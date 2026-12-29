@@ -1,0 +1,18 @@
+# Generated execution files and solver output live only here.
+/.runs/
+/.venv/
+/venv/
+__pycache__/
+*.py[cod]
+*.log
+*.lock
+*.pid
+*.lic
+.env
+config/runtime.local.json
+*.mst
+*.mps
+*.sol
+*.lp
+.pytest_cache/
+# Config JSON and small frozen CSV/model-reference inputs ARE versioned.

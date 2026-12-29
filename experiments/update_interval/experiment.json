@@ -1,0 +1,32 @@
+{
+  "id": "update_interval",
+  "source_root": "update_interval_test",
+  "entry": "update_interval_test/code/run_case.py",
+  "files": [
+    "update_interval_test/code/coordinator.py",
+    "update_interval_test/code/guard.py",
+    "update_interval_test/code/prepare.py",
+    "update_interval_test/code/resource_schedule.py",
+    "update_interval_test/code/review_control.py",
+    "update_interval_test/code/run_case.py",
+    "update_interval_test/configs/cases.csv",
+    "update_interval_test/configs/experiment.json",
+    "update_interval_test/configs/input_files.json",
+    "update_interval_test/inputs/autumn.csv",
+    "update_interval_test/inputs/calibration.json",
+    "update_interval_test/inputs/spring.csv",
+    "update_interval_test/inputs/summer.csv",
+    "update_interval_test/inputs/winter.csv"
+  ],
+  "fixed_endpoint": false,
+  "materialization_requires": ["horizon"],
+  "local_modules": {
+    "coordinator.py": "core/modules/update_interval/coordinator_update_interval_test.py",
+    "guard.py": "core/modules/update_interval/guard.py",
+    "prepare.py": "core/modules/update_interval/prepare_update_interval_test.py",
+    "resource_schedule.py": "core/modules/update_interval/resource_schedule.py",
+    "review_control.py": "core/modules/update_interval/review_control.py",
+    "run_case.py": "core/modules/update_interval/run_case_update_interval_test.py"
+  },
+  "input_paths": []
+}

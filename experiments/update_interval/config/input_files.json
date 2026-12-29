@@ -1,0 +1,122 @@
+[
+  {
+    "file": "winter.csv",
+    "sha256": "501acc935d1d7483e21028772529f18a25a73c16e2fa07416862c789a20ed00c"
+  },
+  {
+    "file": "spring.csv",
+    "sha256": "2ebaa2fe1dbe2afd54f40be8fdd2df15b7d06308bd0a8d82ae8c12e5519de01c"
+  },
+  {
+    "file": "summer.csv",
+    "sha256": "3db8566efd5d2c5adfd58a6f639732585872cf983f361cbf0e85099f005b497a"
+  },
+  {
+    "file": "autumn.csv",
+    "sha256": "7fb2c45ba927675c126292753c00d85becca672ab5f24526d66789b15d612adf"
+  },
+  {
+    "file": "calibration.json",
+    "sha256": "9005376ecfea0ef60ff82520d8a4d7c5592fe29e6839b313eb87e8d9655e39ab"
+  },
+  {
+    "file": "warmup_sources.json",
+    "sha256": "6616b7416a3cba2885018790f78da5282bd5622a63726df96359202acbf4262f"
+  },
+  {
+    "file": "warmup\\p2v_ramp_winter_perfect.csv",
+    "sha256": "e0187f25e381a7d5b6e33869d40329a9fff2e2ecec24c78cee6cff3c0b74f0ca"
+  },
+  {
+    "file": "warmup\\p2v_ramp_winter_iid.csv",
+    "sha256": "b2ccaa05edfae6f8486441a4dd76d02e8f88853716bcef507a06ad805d653c94"
+  },
+  {
+    "file": "warmup\\p2v_ramp_winter_ar1.csv",
+    "sha256": "c69db8a2a1dbed5e71ee4216235a7334e325788368d1b515e191e5dd374d29cd"
+  },
+  {
+    "file": "warmup\\peak_ramp_winter_perfect.csv",
+    "sha256": "14fce949be0ea90aafa466937d76c1dbbaf878e2366229d366f1ec660c21e6d2"
+  },
+  {
+    "file": "warmup\\peak_ramp_winter_iid.csv",
+    "sha256": "47ef86153932b45ecbd7dbba4ce9607772028231c3ed64d568098fcc38488006"
+  },
+  {
+    "file": "warmup\\peak_ramp_winter_ar1.csv",
+    "sha256": "2ad0837498d35f35654e6a648bd799b499c42f2e9b61c23ee6ff0716669cff09"
+  },
+  {
+    "file": "warmup\\p2v_ramp_spring_perfect.csv",
+    "sha256": "e684e44e70c949e8cd5e1db54a1709005783fd0c2dd7f4e5adc482ed5ddcc3f9"
+  },
+  {
+    "file": "warmup\\p2v_ramp_spring_iid.csv",
+    "sha256": "c1923fb983faaba606b778adb8a59f213e8804e98ee2306942546a79743f6859"
+  },
+  {
+    "file": "warmup\\p2v_ramp_spring_ar1.csv",
+    "sha256": "c6ad8ac3255ac6d6ad3dde9dfdb172575fc7486aee5316cceeacbbfc4374f849"
+  },
+  {
+    "file": "warmup\\peak_ramp_spring_perfect.csv",
+    "sha256": "814f898a2e37b6dc653aea54a4becbee2b83140bacc94e5c7181eb5448f3c653"
+  },
+  {
+    "file": "warmup\\peak_ramp_spring_iid.csv",
+    "sha256": "ca853af0093d0aa7de876a4d2b40f2608580c37fd100adaca1c716e4b602b66e"
+  },
+  {
+    "file": "warmup\\peak_ramp_spring_ar1.csv",
+    "sha256": "9fecb9ed1916b597c4b709b156ea5fc9a9bfce6003b8ed17ad8ca61f3090c9dd"
+  },
+  {
+    "file": "warmup\\p2v_ramp_summer_perfect.csv",
+    "sha256": "bf32605af4b4d063be7cf4142eba914b550434c53c58421a556ae359dc706087"
+  },
+  {
+    "file": "warmup\\p2v_ramp_summer_iid.csv",
+    "sha256": "f5e510fb019e76d16b38548c4a0234523661bdf2d9ff717e35131038a7687713"
+  },
+  {
+    "file": "warmup\\p2v_ramp_summer_ar1.csv",
+    "sha256": "b99de3f0a0e5ddcfe6123460a6ed244fb83c16954a0ff6e03454964c0c0e7412"
+  },
+  {
+    "file": "warmup\\peak_ramp_summer_perfect.csv",
+    "sha256": "028acce95c88a8bd6b061e034bc863f22cdea94f4753b5d8241b26b4294d1475"
+  },
+  {
+    "file": "warmup\\peak_ramp_summer_iid.csv",
+    "sha256": "97d154ef96c76fb5477e81c006407c3bb6e1eaeccc8125d6eaf43a5bcbb91d57"
+  },
+  {
+    "file": "warmup\\peak_ramp_summer_ar1.csv",
+    "sha256": "d319ba2ccd903be5e4c671085f900880e051350b39bf5a1b773004703e70a377"
+  },
+  {
+    "file": "warmup\\p2v_ramp_autumn_perfect.csv",
+    "sha256": "1aa325b6544a4b03169443dd8a2f0696904888ad24c878d6beb6c6bfacfac1ed"
+  },
+  {
+    "file": "warmup\\p2v_ramp_autumn_iid.csv",
+    "sha256": "9048c840e88c31771666239683db2da3b7d8fd5ac761466ba9287065bc848dec"
+  },
+  {
+    "file": "warmup\\p2v_ramp_autumn_ar1.csv",
+    "sha256": "018af9075152256dbaefbc2299c6860a29f8e021a00bc58bc8bd9cd88c8cc6c0"
+  },
+  {
+    "file": "warmup\\peak_ramp_autumn_perfect.csv",
+    "sha256": "e95ea8827586a92f22d88f73bfe6637e8e3d278181564303a7f7224d0c9639b5"
+  },
+  {
+    "file": "warmup\\peak_ramp_autumn_iid.csv",
+    "sha256": "2f764aa38262f3da93b805a46d30be98dea3ae855880584cfea9a8b7e0f70b13"
+  },
+  {
+    "file": "warmup\\peak_ramp_autumn_ar1.csv",
+    "sha256": "ffd57d6d53defcc1a0c9cfcb26b5bd0e1f534043e01d1e360cf480cdc931cede"
+  }
+]

@@ -1,0 +1,30 @@
+{
+  "id": "four_hour_p2v",
+  "source_root": "four_hour_test",
+  "entry": "four_hour_test/code/run_case.py",
+  "files": [
+    "four_hour_test/code/io_utils.py",
+    "four_hour_test/code/postrun_review.py",
+    "four_hour_test/code/prediction.py",
+    "four_hour_test/code/prepare_inputs.py",
+    "four_hour_test/code/run_case.py",
+    "four_hour_test/code/run_pilot.py",
+    "four_hour_test/configs/experiment.json",
+    "four_hour_test/configs/runtime.json",
+    "four_hour_test/inputs/autumn.csv",
+    "four_hour_test/inputs/spring.csv",
+    "four_hour_test/inputs/summer.csv",
+    "four_hour_test/inputs/winter.csv"
+  ],
+  "fixed_endpoint": false,
+  "materialization_shared_roots": ["hpc_seasonal_actual_load_noise"],
+  "local_modules": {
+    "io_utils.py": "core/modules/four_hour_p2v/io_utils.py",
+    "postrun_review.py": "core/modules/four_hour_p2v/postrun_review.py",
+    "prediction.py": "core/modules/four_hour_p2v/prediction.py",
+    "prepare_inputs.py": "core/modules/four_hour_p2v/prepare_inputs_four_hour_test.py",
+    "run_case.py": "core/modules/four_hour_p2v/run_case_four_hour_test.py",
+    "run_pilot.py": "core/modules/four_hour_p2v/run_pilot.py"
+  },
+  "input_paths": []
+}

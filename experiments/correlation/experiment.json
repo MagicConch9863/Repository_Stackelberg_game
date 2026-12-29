@@ -1,0 +1,28 @@
+{
+  "id": "correlation",
+  "source_root": "study_queue",
+  "entry": "study_queue/code/run_queue.py",
+  "files": [
+    "study_queue/code/prepare.py",
+    "study_queue/code/prepare_horizon_seeds.py",
+    "study_queue/code/prepare_mpc3h.py",
+    "study_queue/code/prepare_rho01.py",
+    "study_queue/code/run_queue.py",
+    "study_queue/code/run_rho_ol4h.py",
+    "study_queue/code/verify.py",
+    "study_queue/configs/plan.json",
+    "study_queue/configs/rho01_cases.csv"
+  ],
+  "fixed_endpoint": false,
+  "materialization_requires": ["horizon", "monte_carlo"],
+  "local_modules": {
+    "prepare.py": "core/modules/correlation/prepare_study_queue.py",
+    "prepare_horizon_seeds.py": "core/modules/correlation/prepare_horizon_seeds.py",
+    "prepare_mpc3h.py": "core/modules/correlation/prepare_mpc3h.py",
+    "prepare_rho01.py": "core/modules/correlation/prepare_rho01.py",
+    "run_queue.py": "core/modules/correlation/run_queue.py",
+    "run_rho_ol4h.py": "core/modules/correlation/run_rho_ol4h.py",
+    "verify.py": "core/modules/correlation/verify.py"
+  },
+  "input_paths": []
+}

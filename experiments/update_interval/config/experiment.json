@@ -1,0 +1,62 @@
+{
+  "version": "update_interval_4h_v1",
+  "horizon_steps": 16,
+  "horizons_mpc": [
+    8,
+    16,
+    24,
+    32
+  ],
+  "horizon_ol": 96,
+  "warmup_steps": 16,
+  "official_steps": 288,
+  "dt_hours": 0.25,
+  "rho": 0.9,
+  "iid_aggregate_std_fraction": 0.2,
+  "summer_pv_safety_factor": 0.95,
+  "leader_ramp_weight": 0.05,
+  "degradation_eur_per_kwh": 0.05,
+  "target_gap": 0.1,
+  "acceptance_gap_after_second": 0.2,
+  "time_limits_s": [
+    60,
+    120,
+    600
+  ],
+  "threads_per_case": 8,
+  "solver_mip_focus": 3,
+  "validation_tolerance": 3e-05,
+  "grid_exchange_mode": "grid_export",
+  "measurement": "previous_completed_interval",
+  "history_steps": 1,
+  "ol_forecast": "nominal",
+  "pilot_family": "matched",
+  "parallel_cases": 8,
+  "task_count": 48,
+  "seeds": {
+    "matched": [
+      20250903
+    ]
+  },
+  "seed_labels": {
+    "20250903": "S1"
+  },
+  "dates": {
+    "winter": "2025-01-15",
+    "spring": "2025-04-15",
+    "summer": "2025-07-15",
+    "autumn": "2025-10-15"
+  },
+  "update_intervals_minutes": [
+    60,
+    120
+  ],
+  "scheduler_poll_seconds": 15,
+  "max_case_restarts": 1,
+  "comparison": "MPC 4h: updates every 15, 60 and 120 minutes",
+  "queue_order": [
+    "ar1",
+    "perfect",
+    "iid"
+  ]
+}

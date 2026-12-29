@@ -1,0 +1,17 @@
+{
+  "id": "four_hour_peak",
+  "source_root": "four_hour_peak_ramp",
+  "entry": "four_hour_peak_ramp/code/run_case.py",
+  "files": [
+    "four_hour_peak_ramp/code/run_case.py",
+    "four_hour_peak_ramp/code/solve_window.py",
+    "four_hour_peak_ramp/configs/experiment.json"
+  ],
+  "fixed_endpoint": false,
+  "materialization_requires": ["four_hour_p2v"],
+  "local_modules": {
+    "run_case.py": "core/modules/four_hour_peak/run_case_four_hour_peak_ramp.py",
+    "solve_window.py": "core/modules/four_hour_peak/solve_window_four_hour_peak_ramp.py"
+  },
+  "input_paths": []
+}

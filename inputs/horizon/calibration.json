@@ -1,0 +1,22 @@
+{
+  "winter": {
+    "pv_scale": 1.0,
+    "source_320_rows_match": true,
+    "nominal_mean_grid_kw": 5.860909183594969
+  },
+  "spring": {
+    "pv_scale": 1.0,
+    "source_320_rows_match": true,
+    "nominal_mean_grid_kw": 1.700220905032119
+  },
+  "summer": {
+    "pv_scale": 0.17311586370171345,
+    "source_320_rows_match": true,
+    "nominal_mean_grid_kw": 1.925728933808288
+  },
+  "autumn": {
+    "pv_scale": 1.0,
+    "source_320_rows_match": true,
+    "nominal_mean_grid_kw": 3.4393530083693373
+  }
+}

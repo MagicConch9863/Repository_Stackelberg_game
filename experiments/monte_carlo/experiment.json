@@ -1,0 +1,32 @@
+{
+  "id": "monte_carlo",
+  "source_root": "monte_carlo_3seeds",
+  "entry": "monte_carlo_3seeds/code/run_case.py",
+  "files": [
+    "monte_carlo_3seeds/code/io_utils.py",
+    "monte_carlo_3seeds/code/prediction.py",
+    "monte_carlo_3seeds/code/run_case.py",
+    "monte_carlo_3seeds/code/run_suite.py",
+    "monte_carlo_3seeds/code/solve_policy.py",
+    "monte_carlo_3seeds/configs/experiment.json",
+    "monte_carlo_3seeds/inputs/autumn.csv",
+    "monte_carlo_3seeds/inputs/spring.csv",
+    "monte_carlo_3seeds/inputs/summer.csv",
+    "monte_carlo_3seeds/inputs/winter.csv",
+    "monte_carlo_3seeds/source/forecast_mpc/experiment_core/__init__.py",
+    "monte_carlo_3seeds/source/forecast_mpc/experiment_core/load_process.py",
+    "monte_carlo_3seeds/source/forecast_mpc/experiment_core/stackelberg_mpc.py",
+    "monte_carlo_3seeds/source/stackelberg_scenario_analysis/phase4/p4_common.py",
+    "monte_carlo_3seeds/source/stackelberg_scenario_analysis/phase4/settings.py",
+    "monte_carlo_3seeds/source/stackelberg_scenario_analysis/phase4/soc_soft_band.py"
+  ],
+  "fixed_endpoint": false,
+  "local_modules": {
+    "io_utils.py": "core/modules/four_hour_p2v/io_utils.py",
+    "prediction.py": "core/modules/four_hour_p2v/prediction.py",
+    "run_case.py": "core/modules/monte_carlo/run_case_monte_carlo_3seeds.py",
+    "run_suite.py": "core/modules/monte_carlo/run_suite_monte_carlo_3seeds.py",
+    "solve_policy.py": "core/modules/monte_carlo/solve_policy_monte_carlo_3seeds.py"
+  },
+  "input_paths": []
+}

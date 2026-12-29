@@ -1,0 +1,1216 @@
+{
+  "fixed_endpoint_ar1_test": {
+    "id": "fixed_endpoint/fixed_endpoint_ar1_test",
+    "source_root": "fixed_endpoint_ar1_test",
+    "entry": "fixed_endpoint_ar1_test/code/run_managed_case.py",
+    "files": [
+      "fixed_endpoint_ar1_test/code/common.py",
+      "fixed_endpoint_ar1_test/code/run_case.py",
+      "fixed_endpoint_ar1_test/code/run_managed_case.py",
+      "fixed_endpoint_ar1_test/code/solve_window.py",
+      "fixed_endpoint_ar1_test/code/initial_reference.py",
+      "fixed_endpoint_ar1_test/configs/cases.json",
+      "fixed_endpoint_ar1_test/configs/experiment.json",
+      "fixed_endpoint_ar1_test/configs/input_files.json",
+      "fixed_endpoint_ar1_test/inputs/ar1.csv",
+      "fixed_endpoint_ar1_test/inputs/nominal.csv"
+    ],
+    "fixed_endpoint": true,
+    "profile_id": "fixed_38ecb1d671a2",
+    "config_snapshot": "experiments/fixed_endpoint/config/configs.json",
+    "input_paths": [
+      "fixed_endpoint_ar1_test/inputs/ar1.csv",
+      "fixed_endpoint_ar1_test/inputs/nominal.csv"
+    ],
+    "output_pattern": "fixed_endpoint_ar1_test/results/<scenario>/start_<hour>/<OL|MPC>",
+    "initial_plan_rule": "shared_OL_initial_required; own_MPC_initial_preparation_available_only_if_explicitly_requested",
+    "local_modules": {
+      "common.py": "core/modules/fixed_endpoint/algorithms/common_ar1_historical.py",
+      "run_case.py": "core/modules/fixed_endpoint/algorithms/run_case_ar1_historical.py",
+      "run_managed_case.py": "core/modules/fixed_endpoint/execution/run_managed_case.py",
+      "solve_window.py": "core/modules/fixed_endpoint/algorithms/solve_window_ar1_historical.py",
+      "initial_reference.py": "core/modules/fixed_endpoint/algorithms/initial_reference_historical.py"
+    }
+  },
+  "fixed_endpoint_autumn_ar1_historical_test": {
+    "id": "fixed_endpoint/fixed_endpoint_autumn_ar1_historical_test",
+    "source_root": "fixed_endpoint_autumn_ar1_historical_test",
+    "entry": "fixed_endpoint_autumn_ar1_historical_test/code/run_managed_case.py",
+    "files": [
+      "fixed_endpoint_autumn_ar1_historical_test/code/common.py",
+      "fixed_endpoint_autumn_ar1_historical_test/code/run_case.py",
+      "fixed_endpoint_autumn_ar1_historical_test/code/run_managed_case.py",
+      "fixed_endpoint_autumn_ar1_historical_test/code/solve_window.py",
+      "fixed_endpoint_autumn_ar1_historical_test/code/initial_reference.py",
+      "fixed_endpoint_autumn_ar1_historical_test/configs/cases.json",
+      "fixed_endpoint_autumn_ar1_historical_test/configs/experiment.json",
+      "fixed_endpoint_autumn_ar1_historical_test/configs/input_files.json",
+      "fixed_endpoint_autumn_ar1_historical_test/inputs/ar1.csv",
+      "fixed_endpoint_autumn_ar1_historical_test/inputs/nominal.csv"
+    ],
+    "fixed_endpoint": true,
+    "profile_id": "fixed_2d300a23a785",
+    "config_snapshot": "experiments/fixed_endpoint/config/configs.json",
+    "input_paths": [
+      "fixed_endpoint_autumn_ar1_historical_test/inputs/ar1.csv",
+      "fixed_endpoint_autumn_ar1_historical_test/inputs/nominal.csv"
+    ],
+    "output_pattern": "fixed_endpoint_autumn_ar1_historical_test/results/<scenario>/start_<hour>/<OL|MPC>",
+    "initial_plan_rule": "shared_OL_initial_required; own_MPC_initial_preparation_available_only_if_explicitly_requested",
+    "local_modules": {
+      "common.py": "core/modules/fixed_endpoint/algorithms/common_ar1_historical.py",
+      "run_case.py": "core/modules/fixed_endpoint/algorithms/run_case_ar1_historical.py",
+      "run_managed_case.py": "core/modules/fixed_endpoint/execution/run_managed_case.py",
+      "solve_window.py": "core/modules/fixed_endpoint/algorithms/solve_window_ar1_historical.py",
+      "initial_reference.py": "core/modules/fixed_endpoint/algorithms/initial_reference_historical.py"
+    }
+  },
+  "fixed_endpoint_autumn_ar1_remaining_window_test": {
+    "id": "fixed_endpoint/fixed_endpoint_autumn_ar1_remaining_window_test",
+    "source_root": "fixed_endpoint_autumn_ar1_remaining_window_test",
+    "entry": "fixed_endpoint_autumn_ar1_remaining_window_test/code/run_managed_case.py",
+    "files": [
+      "fixed_endpoint_autumn_ar1_remaining_window_test/code/common.py",
+      "fixed_endpoint_autumn_ar1_remaining_window_test/code/dual_certificate.py",
+      "fixed_endpoint_autumn_ar1_remaining_window_test/code/run_case.py",
+      "fixed_endpoint_autumn_ar1_remaining_window_test/code/run_managed_case.py",
+      "fixed_endpoint_autumn_ar1_remaining_window_test/code/solve_window.py",
+      "fixed_endpoint_autumn_ar1_remaining_window_test/code/initial_reference.py",
+      "fixed_endpoint_autumn_ar1_remaining_window_test/configs/cases.json",
+      "fixed_endpoint_autumn_ar1_remaining_window_test/configs/experiment.json",
+      "fixed_endpoint_autumn_ar1_remaining_window_test/configs/input_files.json",
+      "fixed_endpoint_autumn_ar1_remaining_window_test/inputs/ar1.csv",
+      "fixed_endpoint_autumn_ar1_remaining_window_test/inputs/nominal.csv"
+    ],
+    "fixed_endpoint": true,
+    "profile_id": "fixed_5253e818a2ee",
+    "config_snapshot": "experiments/fixed_endpoint/config/configs.json",
+    "input_paths": [
+      "fixed_endpoint_autumn_ar1_remaining_window_test/inputs/ar1.csv",
+      "fixed_endpoint_autumn_ar1_remaining_window_test/inputs/nominal.csv"
+    ],
+    "output_pattern": "fixed_endpoint_autumn_ar1_remaining_window_test/results/<scenario>/start_<hour>/<OL|MPC>",
+    "initial_plan_rule": "shared_OL_initial_required; own_MPC_initial_preparation_available_only_if_explicitly_requested",
+    "local_modules": {
+      "common.py": "core/modules/fixed_endpoint/algorithms/common_ar1_remaining.py",
+      "dual_certificate.py": "core/modules/fixed_endpoint/validation/dual_certificate.py",
+      "run_case.py": "core/modules/fixed_endpoint/algorithms/run_case_ar1_remaining.py",
+      "run_managed_case.py": "core/modules/fixed_endpoint/execution/run_managed_case.py",
+      "solve_window.py": "core/modules/fixed_endpoint/algorithms/solve_window_ar1_remaining.py",
+      "initial_reference.py": "core/modules/fixed_endpoint/algorithms/initial_reference_remaining.py"
+    }
+  },
+  "fixed_endpoint_remaining_test": {
+    "id": "fixed_endpoint/fixed_endpoint_remaining_test",
+    "source_root": "fixed_endpoint_remaining_test",
+    "entry": "fixed_endpoint_remaining_test/code/run_managed_case.py",
+    "files": [
+      "fixed_endpoint_remaining_test/code/common.py",
+      "fixed_endpoint_remaining_test/code/dual_certificate.py",
+      "fixed_endpoint_remaining_test/code/run_case.py",
+      "fixed_endpoint_remaining_test/code/run_managed_case.py",
+      "fixed_endpoint_remaining_test/code/solve_window.py",
+      "fixed_endpoint_remaining_test/code/initial_reference.py",
+      "fixed_endpoint_remaining_test/configs/cases.json",
+      "fixed_endpoint_remaining_test/configs/experiment.json",
+      "fixed_endpoint_remaining_test/configs/input_files.json",
+      "fixed_endpoint_remaining_test/inputs/ar1.csv",
+      "fixed_endpoint_remaining_test/inputs/iid.csv"
+    ],
+    "fixed_endpoint": true,
+    "profile_id": "fixed_5253e818a2ee",
+    "config_snapshot": "experiments/fixed_endpoint/config/configs.json",
+    "input_paths": [
+      "fixed_endpoint_remaining_test/inputs/ar1.csv",
+      "fixed_endpoint_remaining_test/inputs/iid.csv"
+    ],
+    "output_pattern": "fixed_endpoint_remaining_test/results/<scenario>/start_<hour>/<OL|MPC>",
+    "initial_plan_rule": "shared_OL_initial_required; own_MPC_initial_preparation_available_only_if_explicitly_requested",
+    "local_modules": {
+      "common.py": "core/modules/fixed_endpoint/algorithms/common_ar1_remaining.py",
+      "dual_certificate.py": "core/modules/fixed_endpoint/validation/dual_certificate.py",
+      "run_case.py": "core/modules/fixed_endpoint/algorithms/run_case_ar1_remaining.py",
+      "run_managed_case.py": "core/modules/fixed_endpoint/execution/run_managed_case.py",
+      "solve_window.py": "core/modules/fixed_endpoint/algorithms/solve_window_ar1_remaining.py",
+      "initial_reference.py": "core/modules/fixed_endpoint/algorithms/initial_reference_remaining.py"
+    }
+  },
+  "fixed_endpoint_seed2_gap10_autumn_ar1_historical_test": {
+    "id": "fixed_endpoint/fixed_endpoint_seed2_gap10_autumn_ar1_historical_test",
+    "source_root": "fixed_endpoint_seed2_gap10_autumn_ar1_historical_test",
+    "entry": "fixed_endpoint_seed2_gap10_autumn_ar1_historical_test/code/run_managed_case.py",
+    "files": [
+      "fixed_endpoint_seed2_gap10_autumn_ar1_historical_test/code/common.py",
+      "fixed_endpoint_seed2_gap10_autumn_ar1_historical_test/code/run_case.py",
+      "fixed_endpoint_seed2_gap10_autumn_ar1_historical_test/code/run_managed_case.py",
+      "fixed_endpoint_seed2_gap10_autumn_ar1_historical_test/code/solve_window.py",
+      "fixed_endpoint_seed2_gap10_autumn_ar1_historical_test/code/initial_reference.py",
+      "fixed_endpoint_seed2_gap10_autumn_ar1_historical_test/configs/cases.json",
+      "fixed_endpoint_seed2_gap10_autumn_ar1_historical_test/configs/experiment.json",
+      "fixed_endpoint_seed2_gap10_autumn_ar1_historical_test/configs/input_files.json",
+      "fixed_endpoint_seed2_gap10_autumn_ar1_historical_test/inputs/ar1.csv",
+      "fixed_endpoint_seed2_gap10_autumn_ar1_historical_test/inputs/nominal.csv"
+    ],
+    "fixed_endpoint": true,
+    "profile_id": "fixed_44f10c74e052",
+    "config_snapshot": "experiments/fixed_endpoint/config/configs.json",
+    "input_paths": [
+      "fixed_endpoint_seed2_gap10_autumn_ar1_historical_test/inputs/ar1.csv",
+      "fixed_endpoint_seed2_gap10_autumn_ar1_historical_test/inputs/nominal.csv"
+    ],
+    "output_pattern": "fixed_endpoint_seed2_gap10_autumn_ar1_historical_test/results/<scenario>/start_<hour>/<OL|MPC>",
+    "initial_plan_rule": "shared_OL_initial_required; own_MPC_initial_preparation_available_only_if_explicitly_requested",
+    "local_modules": {
+      "common.py": "core/modules/fixed_endpoint/algorithms/common_ar1_historical.py",
+      "run_case.py": "core/modules/fixed_endpoint/algorithms/run_case_ar1_historical.py",
+      "run_managed_case.py": "core/modules/fixed_endpoint/execution/run_managed_case.py",
+      "solve_window.py": "core/modules/fixed_endpoint/algorithms/solve_window_threshold.py",
+      "initial_reference.py": "core/modules/fixed_endpoint/algorithms/initial_reference_threshold.py"
+    }
+  },
+  "fixed_endpoint_seed2_gap10_spring_ar1_historical_test": {
+    "id": "fixed_endpoint/fixed_endpoint_seed2_gap10_spring_ar1_historical_test",
+    "source_root": "fixed_endpoint_seed2_gap10_spring_ar1_historical_test",
+    "entry": "fixed_endpoint_seed2_gap10_spring_ar1_historical_test/code/run_managed_case.py",
+    "files": [
+      "fixed_endpoint_seed2_gap10_spring_ar1_historical_test/code/common.py",
+      "fixed_endpoint_seed2_gap10_spring_ar1_historical_test/code/run_case.py",
+      "fixed_endpoint_seed2_gap10_spring_ar1_historical_test/code/run_managed_case.py",
+      "fixed_endpoint_seed2_gap10_spring_ar1_historical_test/code/solve_window.py",
+      "fixed_endpoint_seed2_gap10_spring_ar1_historical_test/code/initial_reference.py",
+      "fixed_endpoint_seed2_gap10_spring_ar1_historical_test/configs/cases.json",
+      "fixed_endpoint_seed2_gap10_spring_ar1_historical_test/configs/experiment.json",
+      "fixed_endpoint_seed2_gap10_spring_ar1_historical_test/configs/input_files.json",
+      "fixed_endpoint_seed2_gap10_spring_ar1_historical_test/inputs/ar1.csv",
+      "fixed_endpoint_seed2_gap10_spring_ar1_historical_test/inputs/nominal.csv"
+    ],
+    "fixed_endpoint": true,
+    "profile_id": "fixed_66c564b963dd",
+    "config_snapshot": "experiments/fixed_endpoint/config/configs.json",
+    "input_paths": [
+      "fixed_endpoint_seed2_gap10_spring_ar1_historical_test/inputs/ar1.csv",
+      "fixed_endpoint_seed2_gap10_spring_ar1_historical_test/inputs/nominal.csv"
+    ],
+    "output_pattern": "fixed_endpoint_seed2_gap10_spring_ar1_historical_test/results/<scenario>/start_<hour>/<OL|MPC>",
+    "initial_plan_rule": "shared_OL_initial_required; own_MPC_initial_preparation_available_only_if_explicitly_requested",
+    "local_modules": {
+      "common.py": "core/modules/fixed_endpoint/algorithms/common_ar1_historical.py",
+      "run_case.py": "core/modules/fixed_endpoint/algorithms/run_case_ar1_historical.py",
+      "run_managed_case.py": "core/modules/fixed_endpoint/execution/run_managed_case.py",
+      "solve_window.py": "core/modules/fixed_endpoint/algorithms/solve_window_threshold.py",
+      "initial_reference.py": "core/modules/fixed_endpoint/algorithms/initial_reference_historical.py"
+    }
+  },
+  "fixed_endpoint_seed2_gap10_summer_ar1_historical_test": {
+    "id": "fixed_endpoint/fixed_endpoint_seed2_gap10_summer_ar1_historical_test",
+    "source_root": "fixed_endpoint_seed2_gap10_summer_ar1_historical_test",
+    "entry": "fixed_endpoint_seed2_gap10_summer_ar1_historical_test/code/run_managed_case.py",
+    "files": [
+      "fixed_endpoint_seed2_gap10_summer_ar1_historical_test/code/common.py",
+      "fixed_endpoint_seed2_gap10_summer_ar1_historical_test/code/run_case.py",
+      "fixed_endpoint_seed2_gap10_summer_ar1_historical_test/code/run_managed_case.py",
+      "fixed_endpoint_seed2_gap10_summer_ar1_historical_test/code/solve_window.py",
+      "fixed_endpoint_seed2_gap10_summer_ar1_historical_test/code/initial_reference.py",
+      "fixed_endpoint_seed2_gap10_summer_ar1_historical_test/configs/cases.json",
+      "fixed_endpoint_seed2_gap10_summer_ar1_historical_test/configs/experiment.json",
+      "fixed_endpoint_seed2_gap10_summer_ar1_historical_test/configs/input_files.json",
+      "fixed_endpoint_seed2_gap10_summer_ar1_historical_test/inputs/ar1.csv",
+      "fixed_endpoint_seed2_gap10_summer_ar1_historical_test/inputs/nominal.csv"
+    ],
+    "fixed_endpoint": true,
+    "profile_id": "fixed_66c564b963dd",
+    "config_snapshot": "experiments/fixed_endpoint/config/configs.json",
+    "input_paths": [
+      "fixed_endpoint_seed2_gap10_summer_ar1_historical_test/inputs/ar1.csv",
+      "fixed_endpoint_seed2_gap10_summer_ar1_historical_test/inputs/nominal.csv"
+    ],
+    "output_pattern": "fixed_endpoint_seed2_gap10_summer_ar1_historical_test/results/<scenario>/start_<hour>/<OL|MPC>",
+    "initial_plan_rule": "shared_OL_initial_required; own_MPC_initial_preparation_available_only_if_explicitly_requested",
+    "local_modules": {
+      "common.py": "core/modules/fixed_endpoint/algorithms/common_ar1_historical.py",
+      "run_case.py": "core/modules/fixed_endpoint/algorithms/run_case_ar1_historical.py",
+      "run_managed_case.py": "core/modules/fixed_endpoint/execution/run_managed_case.py",
+      "solve_window.py": "core/modules/fixed_endpoint/algorithms/solve_window_threshold.py",
+      "initial_reference.py": "core/modules/fixed_endpoint/algorithms/initial_reference_historical.py"
+    }
+  },
+  "fixed_endpoint_seed2_gap10_winter_ar1_historical_test": {
+    "id": "fixed_endpoint/fixed_endpoint_seed2_gap10_winter_ar1_historical_test",
+    "source_root": "fixed_endpoint_seed2_gap10_winter_ar1_historical_test",
+    "entry": "fixed_endpoint_seed2_gap10_winter_ar1_historical_test/code/run_managed_case.py",
+    "files": [
+      "fixed_endpoint_seed2_gap10_winter_ar1_historical_test/code/common.py",
+      "fixed_endpoint_seed2_gap10_winter_ar1_historical_test/code/run_case.py",
+      "fixed_endpoint_seed2_gap10_winter_ar1_historical_test/code/run_managed_case.py",
+      "fixed_endpoint_seed2_gap10_winter_ar1_historical_test/code/solve_window.py",
+      "fixed_endpoint_seed2_gap10_winter_ar1_historical_test/code/initial_reference.py",
+      "fixed_endpoint_seed2_gap10_winter_ar1_historical_test/configs/cases.json",
+      "fixed_endpoint_seed2_gap10_winter_ar1_historical_test/configs/experiment.json",
+      "fixed_endpoint_seed2_gap10_winter_ar1_historical_test/configs/input_files.json",
+      "fixed_endpoint_seed2_gap10_winter_ar1_historical_test/inputs/ar1.csv",
+      "fixed_endpoint_seed2_gap10_winter_ar1_historical_test/inputs/nominal.csv"
+    ],
+    "fixed_endpoint": true,
+    "profile_id": "fixed_44f10c74e052",
+    "config_snapshot": "experiments/fixed_endpoint/config/configs.json",
+    "input_paths": [
+      "fixed_endpoint_seed2_gap10_winter_ar1_historical_test/inputs/ar1.csv",
+      "fixed_endpoint_seed2_gap10_winter_ar1_historical_test/inputs/nominal.csv"
+    ],
+    "output_pattern": "fixed_endpoint_seed2_gap10_winter_ar1_historical_test/results/<scenario>/start_<hour>/<OL|MPC>",
+    "initial_plan_rule": "shared_OL_initial_required; own_MPC_initial_preparation_available_only_if_explicitly_requested",
+    "local_modules": {
+      "common.py": "core/modules/fixed_endpoint/algorithms/common_ar1_historical.py",
+      "run_case.py": "core/modules/fixed_endpoint/algorithms/run_case_ar1_historical.py",
+      "run_managed_case.py": "core/modules/fixed_endpoint/execution/run_managed_case.py",
+      "solve_window.py": "core/modules/fixed_endpoint/algorithms/solve_window_threshold.py",
+      "initial_reference.py": "core/modules/fixed_endpoint/algorithms/initial_reference_threshold.py"
+    }
+  },
+  "fixed_endpoint_seed3_autumn_ar1_historical_test": {
+    "id": "fixed_endpoint/fixed_endpoint_seed3_autumn_ar1_historical_test",
+    "source_root": "fixed_endpoint_seed3_autumn_ar1_historical_test",
+    "entry": "fixed_endpoint_seed3_autumn_ar1_historical_test/code/run_managed_case.py",
+    "files": [
+      "fixed_endpoint_seed3_autumn_ar1_historical_test/code/common.py",
+      "fixed_endpoint_seed3_autumn_ar1_historical_test/code/run_case.py",
+      "fixed_endpoint_seed3_autumn_ar1_historical_test/code/run_managed_case.py",
+      "fixed_endpoint_seed3_autumn_ar1_historical_test/code/solve_window.py",
+      "fixed_endpoint_seed3_autumn_ar1_historical_test/code/initial_reference.py",
+      "fixed_endpoint_seed3_autumn_ar1_historical_test/configs/cases.json",
+      "fixed_endpoint_seed3_autumn_ar1_historical_test/configs/experiment.json",
+      "fixed_endpoint_seed3_autumn_ar1_historical_test/configs/input_files.json",
+      "fixed_endpoint_seed3_autumn_ar1_historical_test/inputs/ar1.csv",
+      "fixed_endpoint_seed3_autumn_ar1_historical_test/inputs/nominal.csv"
+    ],
+    "fixed_endpoint": true,
+    "profile_id": "fixed_d5563831df0b",
+    "config_snapshot": "experiments/fixed_endpoint/config/configs.json",
+    "input_paths": [
+      "fixed_endpoint_seed3_autumn_ar1_historical_test/inputs/ar1.csv",
+      "fixed_endpoint_seed3_autumn_ar1_historical_test/inputs/nominal.csv"
+    ],
+    "output_pattern": "fixed_endpoint_seed3_autumn_ar1_historical_test/results/<scenario>/start_<hour>/<OL|MPC>",
+    "initial_plan_rule": "shared_OL_initial_required; own_MPC_initial_preparation_available_only_if_explicitly_requested",
+    "local_modules": {
+      "common.py": "core/modules/fixed_endpoint/algorithms/common_ar1_historical.py",
+      "run_case.py": "core/modules/fixed_endpoint/algorithms/run_case_ar1_historical.py",
+      "run_managed_case.py": "core/modules/fixed_endpoint/execution/run_managed_case.py",
+      "solve_window.py": "core/modules/fixed_endpoint/algorithms/solve_window_ar1_historical.py",
+      "initial_reference.py": "core/modules/fixed_endpoint/algorithms/initial_reference_historical.py"
+    }
+  },
+  "fixed_endpoint_seed3_autumn_ar1_seed1_method_start08_test": {
+    "id": "fixed_endpoint/fixed_endpoint_seed3_autumn_ar1_seed1_method_start08_test",
+    "source_root": "fixed_endpoint_seed3_autumn_ar1_seed1_method_start08_test",
+    "entry": "fixed_endpoint_seed3_autumn_ar1_seed1_method_start08_test/code/run_managed_case.py",
+    "files": [
+      "fixed_endpoint_seed3_autumn_ar1_seed1_method_start08_test/code/common.py",
+      "fixed_endpoint_seed3_autumn_ar1_seed1_method_start08_test/code/run_case.py",
+      "fixed_endpoint_seed3_autumn_ar1_seed1_method_start08_test/code/run_managed_case.py",
+      "fixed_endpoint_seed3_autumn_ar1_seed1_method_start08_test/code/solve_window.py",
+      "fixed_endpoint_seed3_autumn_ar1_seed1_method_start08_test/code/initial_reference.py",
+      "fixed_endpoint_seed3_autumn_ar1_seed1_method_start08_test/configs/cases.json",
+      "fixed_endpoint_seed3_autumn_ar1_seed1_method_start08_test/configs/experiment.json",
+      "fixed_endpoint_seed3_autumn_ar1_seed1_method_start08_test/configs/input_files.json",
+      "fixed_endpoint_seed3_autumn_ar1_seed1_method_start08_test/inputs/ar1.csv",
+      "fixed_endpoint_seed3_autumn_ar1_seed1_method_start08_test/inputs/nominal.csv"
+    ],
+    "fixed_endpoint": true,
+    "profile_id": "fixed_38ecb1d671a2",
+    "config_snapshot": "experiments/fixed_endpoint/config/configs.json",
+    "input_paths": [
+      "fixed_endpoint_seed3_autumn_ar1_seed1_method_start08_test/inputs/ar1.csv",
+      "fixed_endpoint_seed3_autumn_ar1_seed1_method_start08_test/inputs/nominal.csv"
+    ],
+    "output_pattern": "fixed_endpoint_seed3_autumn_ar1_seed1_method_start08_test/results/<scenario>/start_<hour>/<OL|MPC>",
+    "initial_plan_rule": "shared_OL_initial_required; own_MPC_initial_preparation_available_only_if_explicitly_requested",
+    "local_modules": {
+      "common.py": "core/modules/fixed_endpoint/algorithms/common_ar1_historical.py",
+      "run_case.py": "core/modules/fixed_endpoint/algorithms/run_case_ar1_historical.py",
+      "run_managed_case.py": "core/modules/fixed_endpoint/execution/run_managed_case.py",
+      "solve_window.py": "core/modules/fixed_endpoint/algorithms/solve_window_ar1_historical.py",
+      "initial_reference.py": "core/modules/fixed_endpoint/algorithms/initial_reference_historical.py"
+    }
+  },
+  "fixed_endpoint_seed3_spring_ar1_historical_test": {
+    "id": "fixed_endpoint/fixed_endpoint_seed3_spring_ar1_historical_test",
+    "source_root": "fixed_endpoint_seed3_spring_ar1_historical_test",
+    "entry": "fixed_endpoint_seed3_spring_ar1_historical_test/code/run_managed_case.py",
+    "files": [
+      "fixed_endpoint_seed3_spring_ar1_historical_test/code/common.py",
+      "fixed_endpoint_seed3_spring_ar1_historical_test/code/run_case.py",
+      "fixed_endpoint_seed3_spring_ar1_historical_test/code/run_managed_case.py",
+      "fixed_endpoint_seed3_spring_ar1_historical_test/code/solve_window.py",
+      "fixed_endpoint_seed3_spring_ar1_historical_test/code/initial_reference.py",
+      "fixed_endpoint_seed3_spring_ar1_historical_test/configs/cases.json",
+      "fixed_endpoint_seed3_spring_ar1_historical_test/configs/experiment.json",
+      "fixed_endpoint_seed3_spring_ar1_historical_test/configs/input_files.json",
+      "fixed_endpoint_seed3_spring_ar1_historical_test/inputs/ar1.csv",
+      "fixed_endpoint_seed3_spring_ar1_historical_test/inputs/nominal.csv"
+    ],
+    "fixed_endpoint": true,
+    "profile_id": "fixed_8ba9d75a6459",
+    "config_snapshot": "experiments/fixed_endpoint/config/configs.json",
+    "input_paths": [
+      "fixed_endpoint_seed3_spring_ar1_historical_test/inputs/ar1.csv",
+      "fixed_endpoint_seed3_spring_ar1_historical_test/inputs/nominal.csv"
+    ],
+    "output_pattern": "fixed_endpoint_seed3_spring_ar1_historical_test/results/<scenario>/start_<hour>/<OL|MPC>",
+    "initial_plan_rule": "shared_OL_initial_required; own_MPC_initial_preparation_available_only_if_explicitly_requested",
+    "local_modules": {
+      "common.py": "core/modules/fixed_endpoint/algorithms/common_ar1_historical.py",
+      "run_case.py": "core/modules/fixed_endpoint/algorithms/run_case_ar1_historical.py",
+      "run_managed_case.py": "core/modules/fixed_endpoint/execution/run_managed_case.py",
+      "solve_window.py": "core/modules/fixed_endpoint/algorithms/solve_window_ar1_historical.py",
+      "initial_reference.py": "core/modules/fixed_endpoint/algorithms/initial_reference_historical.py"
+    }
+  },
+  "fixed_endpoint_seed3_summer_ar1_historical_test": {
+    "id": "fixed_endpoint/fixed_endpoint_seed3_summer_ar1_historical_test",
+    "source_root": "fixed_endpoint_seed3_summer_ar1_historical_test",
+    "entry": "fixed_endpoint_seed3_summer_ar1_historical_test/code/run_managed_case.py",
+    "files": [
+      "fixed_endpoint_seed3_summer_ar1_historical_test/code/common.py",
+      "fixed_endpoint_seed3_summer_ar1_historical_test/code/run_case.py",
+      "fixed_endpoint_seed3_summer_ar1_historical_test/code/run_managed_case.py",
+      "fixed_endpoint_seed3_summer_ar1_historical_test/code/solve_window.py",
+      "fixed_endpoint_seed3_summer_ar1_historical_test/code/initial_reference.py",
+      "fixed_endpoint_seed3_summer_ar1_historical_test/configs/cases.json",
+      "fixed_endpoint_seed3_summer_ar1_historical_test/configs/experiment.json",
+      "fixed_endpoint_seed3_summer_ar1_historical_test/configs/input_files.json",
+      "fixed_endpoint_seed3_summer_ar1_historical_test/inputs/ar1.csv",
+      "fixed_endpoint_seed3_summer_ar1_historical_test/inputs/nominal.csv"
+    ],
+    "fixed_endpoint": true,
+    "profile_id": "fixed_d5563831df0b",
+    "config_snapshot": "experiments/fixed_endpoint/config/configs.json",
+    "input_paths": [
+      "fixed_endpoint_seed3_summer_ar1_historical_test/inputs/ar1.csv",
+      "fixed_endpoint_seed3_summer_ar1_historical_test/inputs/nominal.csv"
+    ],
+    "output_pattern": "fixed_endpoint_seed3_summer_ar1_historical_test/results/<scenario>/start_<hour>/<OL|MPC>",
+    "initial_plan_rule": "shared_OL_initial_required; own_MPC_initial_preparation_available_only_if_explicitly_requested",
+    "local_modules": {
+      "common.py": "core/modules/fixed_endpoint/algorithms/common_ar1_historical.py",
+      "run_case.py": "core/modules/fixed_endpoint/algorithms/run_case_ar1_historical.py",
+      "run_managed_case.py": "core/modules/fixed_endpoint/execution/run_managed_case.py",
+      "solve_window.py": "core/modules/fixed_endpoint/algorithms/solve_window_ar1_historical.py",
+      "initial_reference.py": "core/modules/fixed_endpoint/algorithms/initial_reference_historical.py"
+    }
+  },
+  "fixed_endpoint_seed3_summer_ar1_seed1_method_start08_test": {
+    "id": "fixed_endpoint/fixed_endpoint_seed3_summer_ar1_seed1_method_start08_test",
+    "source_root": "fixed_endpoint_seed3_summer_ar1_seed1_method_start08_test",
+    "entry": "fixed_endpoint_seed3_summer_ar1_seed1_method_start08_test/code/run_managed_case.py",
+    "files": [
+      "fixed_endpoint_seed3_summer_ar1_seed1_method_start08_test/code/common.py",
+      "fixed_endpoint_seed3_summer_ar1_seed1_method_start08_test/code/run_case.py",
+      "fixed_endpoint_seed3_summer_ar1_seed1_method_start08_test/code/run_managed_case.py",
+      "fixed_endpoint_seed3_summer_ar1_seed1_method_start08_test/code/solve_window.py",
+      "fixed_endpoint_seed3_summer_ar1_seed1_method_start08_test/code/initial_reference.py",
+      "fixed_endpoint_seed3_summer_ar1_seed1_method_start08_test/configs/cases.json",
+      "fixed_endpoint_seed3_summer_ar1_seed1_method_start08_test/configs/experiment.json",
+      "fixed_endpoint_seed3_summer_ar1_seed1_method_start08_test/configs/input_files.json",
+      "fixed_endpoint_seed3_summer_ar1_seed1_method_start08_test/inputs/ar1.csv",
+      "fixed_endpoint_seed3_summer_ar1_seed1_method_start08_test/inputs/nominal.csv"
+    ],
+    "fixed_endpoint": true,
+    "profile_id": "fixed_38ecb1d671a2",
+    "config_snapshot": "experiments/fixed_endpoint/config/configs.json",
+    "input_paths": [
+      "fixed_endpoint_seed3_summer_ar1_seed1_method_start08_test/inputs/ar1.csv",
+      "fixed_endpoint_seed3_summer_ar1_seed1_method_start08_test/inputs/nominal.csv"
+    ],
+    "output_pattern": "fixed_endpoint_seed3_summer_ar1_seed1_method_start08_test/results/<scenario>/start_<hour>/<OL|MPC>",
+    "initial_plan_rule": "shared_OL_initial_required; own_MPC_initial_preparation_available_only_if_explicitly_requested",
+    "local_modules": {
+      "common.py": "core/modules/fixed_endpoint/algorithms/common_ar1_historical.py",
+      "run_case.py": "core/modules/fixed_endpoint/algorithms/run_case_ar1_historical.py",
+      "run_managed_case.py": "core/modules/fixed_endpoint/execution/run_managed_case.py",
+      "solve_window.py": "core/modules/fixed_endpoint/algorithms/solve_window_ar1_historical.py",
+      "initial_reference.py": "core/modules/fixed_endpoint/algorithms/initial_reference_historical.py"
+    }
+  },
+  "fixed_endpoint_seed3_winter_ar1_historical_test": {
+    "id": "fixed_endpoint/fixed_endpoint_seed3_winter_ar1_historical_test",
+    "source_root": "fixed_endpoint_seed3_winter_ar1_historical_test",
+    "entry": "fixed_endpoint_seed3_winter_ar1_historical_test/code/run_managed_case.py",
+    "files": [
+      "fixed_endpoint_seed3_winter_ar1_historical_test/code/common.py",
+      "fixed_endpoint_seed3_winter_ar1_historical_test/code/run_case.py",
+      "fixed_endpoint_seed3_winter_ar1_historical_test/code/run_managed_case.py",
+      "fixed_endpoint_seed3_winter_ar1_historical_test/code/solve_window.py",
+      "fixed_endpoint_seed3_winter_ar1_historical_test/code/initial_reference.py",
+      "fixed_endpoint_seed3_winter_ar1_historical_test/configs/cases.json",
+      "fixed_endpoint_seed3_winter_ar1_historical_test/configs/experiment.json",
+      "fixed_endpoint_seed3_winter_ar1_historical_test/configs/input_files.json",
+      "fixed_endpoint_seed3_winter_ar1_historical_test/inputs/ar1.csv",
+      "fixed_endpoint_seed3_winter_ar1_historical_test/inputs/nominal.csv"
+    ],
+    "fixed_endpoint": true,
+    "profile_id": "fixed_d5563831df0b",
+    "config_snapshot": "experiments/fixed_endpoint/config/configs.json",
+    "input_paths": [
+      "fixed_endpoint_seed3_winter_ar1_historical_test/inputs/ar1.csv",
+      "fixed_endpoint_seed3_winter_ar1_historical_test/inputs/nominal.csv"
+    ],
+    "output_pattern": "fixed_endpoint_seed3_winter_ar1_historical_test/results/<scenario>/start_<hour>/<OL|MPC>",
+    "initial_plan_rule": "shared_OL_initial_required; own_MPC_initial_preparation_available_only_if_explicitly_requested",
+    "local_modules": {
+      "common.py": "core/modules/fixed_endpoint/algorithms/common_ar1_historical.py",
+      "run_case.py": "core/modules/fixed_endpoint/algorithms/run_case_ar1_historical.py",
+      "run_managed_case.py": "core/modules/fixed_endpoint/execution/run_managed_case.py",
+      "solve_window.py": "core/modules/fixed_endpoint/algorithms/solve_window_ar1_historical.py",
+      "initial_reference.py": "core/modules/fixed_endpoint/algorithms/initial_reference_historical.py"
+    }
+  },
+  "fixed_endpoint_seed3_winter_ar1_seed1_method_start08_test": {
+    "id": "fixed_endpoint/fixed_endpoint_seed3_winter_ar1_seed1_method_start08_test",
+    "source_root": "fixed_endpoint_seed3_winter_ar1_seed1_method_start08_test",
+    "entry": "fixed_endpoint_seed3_winter_ar1_seed1_method_start08_test/code/run_managed_case.py",
+    "files": [
+      "fixed_endpoint_seed3_winter_ar1_seed1_method_start08_test/code/common.py",
+      "fixed_endpoint_seed3_winter_ar1_seed1_method_start08_test/code/run_case.py",
+      "fixed_endpoint_seed3_winter_ar1_seed1_method_start08_test/code/run_managed_case.py",
+      "fixed_endpoint_seed3_winter_ar1_seed1_method_start08_test/code/solve_window.py",
+      "fixed_endpoint_seed3_winter_ar1_seed1_method_start08_test/code/initial_reference.py",
+      "fixed_endpoint_seed3_winter_ar1_seed1_method_start08_test/configs/cases.json",
+      "fixed_endpoint_seed3_winter_ar1_seed1_method_start08_test/configs/experiment.json",
+      "fixed_endpoint_seed3_winter_ar1_seed1_method_start08_test/configs/input_files.json",
+      "fixed_endpoint_seed3_winter_ar1_seed1_method_start08_test/inputs/ar1.csv",
+      "fixed_endpoint_seed3_winter_ar1_seed1_method_start08_test/inputs/nominal.csv"
+    ],
+    "fixed_endpoint": true,
+    "profile_id": "fixed_38ecb1d671a2",
+    "config_snapshot": "experiments/fixed_endpoint/config/configs.json",
+    "input_paths": [
+      "fixed_endpoint_seed3_winter_ar1_seed1_method_start08_test/inputs/ar1.csv",
+      "fixed_endpoint_seed3_winter_ar1_seed1_method_start08_test/inputs/nominal.csv"
+    ],
+    "output_pattern": "fixed_endpoint_seed3_winter_ar1_seed1_method_start08_test/results/<scenario>/start_<hour>/<OL|MPC>",
+    "initial_plan_rule": "shared_OL_initial_required; own_MPC_initial_preparation_available_only_if_explicitly_requested",
+    "local_modules": {
+      "common.py": "core/modules/fixed_endpoint/algorithms/common_ar1_historical.py",
+      "run_case.py": "core/modules/fixed_endpoint/algorithms/run_case_ar1_historical.py",
+      "run_managed_case.py": "core/modules/fixed_endpoint/execution/run_managed_case.py",
+      "solve_window.py": "core/modules/fixed_endpoint/algorithms/solve_window_ar1_historical.py",
+      "initial_reference.py": "core/modules/fixed_endpoint/algorithms/initial_reference_historical.py"
+    }
+  },
+  "fixed_endpoint_seed4_autumn_ar1_historical_test": {
+    "id": "fixed_endpoint/fixed_endpoint_seed4_autumn_ar1_historical_test",
+    "source_root": "fixed_endpoint_seed4_autumn_ar1_historical_test",
+    "entry": "fixed_endpoint_seed4_autumn_ar1_historical_test/code/run_managed_case.py",
+    "files": [
+      "fixed_endpoint_seed4_autumn_ar1_historical_test/code/common.py",
+      "fixed_endpoint_seed4_autumn_ar1_historical_test/code/run_case.py",
+      "fixed_endpoint_seed4_autumn_ar1_historical_test/code/run_managed_case.py",
+      "fixed_endpoint_seed4_autumn_ar1_historical_test/code/solve_window.py",
+      "fixed_endpoint_seed4_autumn_ar1_historical_test/code/initial_reference.py",
+      "fixed_endpoint_seed4_autumn_ar1_historical_test/configs/cases.json",
+      "fixed_endpoint_seed4_autumn_ar1_historical_test/configs/experiment.json",
+      "fixed_endpoint_seed4_autumn_ar1_historical_test/configs/input_files.json",
+      "fixed_endpoint_seed4_autumn_ar1_historical_test/inputs/ar1.csv",
+      "fixed_endpoint_seed4_autumn_ar1_historical_test/inputs/nominal.csv"
+    ],
+    "fixed_endpoint": true,
+    "profile_id": "fixed_d5563831df0b",
+    "config_snapshot": "experiments/fixed_endpoint/config/configs.json",
+    "input_paths": [
+      "fixed_endpoint_seed4_autumn_ar1_historical_test/inputs/ar1.csv",
+      "fixed_endpoint_seed4_autumn_ar1_historical_test/inputs/nominal.csv"
+    ],
+    "output_pattern": "fixed_endpoint_seed4_autumn_ar1_historical_test/results/<scenario>/start_<hour>/<OL|MPC>",
+    "initial_plan_rule": "shared_OL_initial_required; own_MPC_initial_preparation_available_only_if_explicitly_requested",
+    "local_modules": {
+      "common.py": "core/modules/fixed_endpoint/algorithms/common_ar1_historical.py",
+      "run_case.py": "core/modules/fixed_endpoint/algorithms/run_case_ar1_historical.py",
+      "run_managed_case.py": "core/modules/fixed_endpoint/execution/run_managed_case.py",
+      "solve_window.py": "core/modules/fixed_endpoint/algorithms/solve_window_ar1_historical.py",
+      "initial_reference.py": "core/modules/fixed_endpoint/algorithms/initial_reference_historical.py"
+    }
+  },
+  "fixed_endpoint_seed4_autumn_ar1_seed1_method_start08_test": {
+    "id": "fixed_endpoint/fixed_endpoint_seed4_autumn_ar1_seed1_method_start08_test",
+    "source_root": "fixed_endpoint_seed4_autumn_ar1_seed1_method_start08_test",
+    "entry": "fixed_endpoint_seed4_autumn_ar1_seed1_method_start08_test/code/run_managed_case.py",
+    "files": [
+      "fixed_endpoint_seed4_autumn_ar1_seed1_method_start08_test/code/common.py",
+      "fixed_endpoint_seed4_autumn_ar1_seed1_method_start08_test/code/run_case.py",
+      "fixed_endpoint_seed4_autumn_ar1_seed1_method_start08_test/code/run_managed_case.py",
+      "fixed_endpoint_seed4_autumn_ar1_seed1_method_start08_test/code/solve_window.py",
+      "fixed_endpoint_seed4_autumn_ar1_seed1_method_start08_test/code/initial_reference.py",
+      "fixed_endpoint_seed4_autumn_ar1_seed1_method_start08_test/configs/cases.json",
+      "fixed_endpoint_seed4_autumn_ar1_seed1_method_start08_test/configs/experiment.json",
+      "fixed_endpoint_seed4_autumn_ar1_seed1_method_start08_test/configs/input_files.json",
+      "fixed_endpoint_seed4_autumn_ar1_seed1_method_start08_test/inputs/ar1.csv",
+      "fixed_endpoint_seed4_autumn_ar1_seed1_method_start08_test/inputs/nominal.csv"
+    ],
+    "fixed_endpoint": true,
+    "profile_id": "fixed_38ecb1d671a2",
+    "config_snapshot": "experiments/fixed_endpoint/config/configs.json",
+    "input_paths": [
+      "fixed_endpoint_seed4_autumn_ar1_seed1_method_start08_test/inputs/ar1.csv",
+      "fixed_endpoint_seed4_autumn_ar1_seed1_method_start08_test/inputs/nominal.csv"
+    ],
+    "output_pattern": "fixed_endpoint_seed4_autumn_ar1_seed1_method_start08_test/results/<scenario>/start_<hour>/<OL|MPC>",
+    "initial_plan_rule": "shared_OL_initial_required; own_MPC_initial_preparation_available_only_if_explicitly_requested",
+    "local_modules": {
+      "common.py": "core/modules/fixed_endpoint/algorithms/common_ar1_historical.py",
+      "run_case.py": "core/modules/fixed_endpoint/algorithms/run_case_ar1_historical.py",
+      "run_managed_case.py": "core/modules/fixed_endpoint/execution/run_managed_case.py",
+      "solve_window.py": "core/modules/fixed_endpoint/algorithms/solve_window_ar1_historical.py",
+      "initial_reference.py": "core/modules/fixed_endpoint/algorithms/initial_reference_historical.py"
+    }
+  },
+  "fixed_endpoint_seed4_spring_ar1_historical_test": {
+    "id": "fixed_endpoint/fixed_endpoint_seed4_spring_ar1_historical_test",
+    "source_root": "fixed_endpoint_seed4_spring_ar1_historical_test",
+    "entry": "fixed_endpoint_seed4_spring_ar1_historical_test/code/run_managed_case.py",
+    "files": [
+      "fixed_endpoint_seed4_spring_ar1_historical_test/code/common.py",
+      "fixed_endpoint_seed4_spring_ar1_historical_test/code/run_case.py",
+      "fixed_endpoint_seed4_spring_ar1_historical_test/code/run_managed_case.py",
+      "fixed_endpoint_seed4_spring_ar1_historical_test/code/solve_window.py",
+      "fixed_endpoint_seed4_spring_ar1_historical_test/code/initial_reference.py",
+      "fixed_endpoint_seed4_spring_ar1_historical_test/configs/cases.json",
+      "fixed_endpoint_seed4_spring_ar1_historical_test/configs/experiment.json",
+      "fixed_endpoint_seed4_spring_ar1_historical_test/configs/input_files.json",
+      "fixed_endpoint_seed4_spring_ar1_historical_test/inputs/ar1.csv",
+      "fixed_endpoint_seed4_spring_ar1_historical_test/inputs/nominal.csv"
+    ],
+    "fixed_endpoint": true,
+    "profile_id": "fixed_8ba9d75a6459",
+    "config_snapshot": "experiments/fixed_endpoint/config/configs.json",
+    "input_paths": [
+      "fixed_endpoint_seed4_spring_ar1_historical_test/inputs/ar1.csv",
+      "fixed_endpoint_seed4_spring_ar1_historical_test/inputs/nominal.csv"
+    ],
+    "output_pattern": "fixed_endpoint_seed4_spring_ar1_historical_test/results/<scenario>/start_<hour>/<OL|MPC>",
+    "initial_plan_rule": "shared_OL_initial_required; own_MPC_initial_preparation_available_only_if_explicitly_requested",
+    "local_modules": {
+      "common.py": "core/modules/fixed_endpoint/algorithms/common_ar1_historical.py",
+      "run_case.py": "core/modules/fixed_endpoint/algorithms/run_case_ar1_historical.py",
+      "run_managed_case.py": "core/modules/fixed_endpoint/execution/run_managed_case.py",
+      "solve_window.py": "core/modules/fixed_endpoint/algorithms/solve_window_ar1_historical.py",
+      "initial_reference.py": "core/modules/fixed_endpoint/algorithms/initial_reference_historical.py"
+    }
+  },
+  "fixed_endpoint_seed4_spring_ar1_seed1_method_start08_test": {
+    "id": "fixed_endpoint/fixed_endpoint_seed4_spring_ar1_seed1_method_start08_test",
+    "source_root": "fixed_endpoint_seed4_spring_ar1_seed1_method_start08_test",
+    "entry": "fixed_endpoint_seed4_spring_ar1_seed1_method_start08_test/code/run_managed_case.py",
+    "files": [
+      "fixed_endpoint_seed4_spring_ar1_seed1_method_start08_test/code/common.py",
+      "fixed_endpoint_seed4_spring_ar1_seed1_method_start08_test/code/run_case.py",
+      "fixed_endpoint_seed4_spring_ar1_seed1_method_start08_test/code/run_managed_case.py",
+      "fixed_endpoint_seed4_spring_ar1_seed1_method_start08_test/code/solve_window.py",
+      "fixed_endpoint_seed4_spring_ar1_seed1_method_start08_test/code/initial_reference.py",
+      "fixed_endpoint_seed4_spring_ar1_seed1_method_start08_test/configs/cases.json",
+      "fixed_endpoint_seed4_spring_ar1_seed1_method_start08_test/configs/experiment.json",
+      "fixed_endpoint_seed4_spring_ar1_seed1_method_start08_test/configs/input_files.json",
+      "fixed_endpoint_seed4_spring_ar1_seed1_method_start08_test/inputs/ar1.csv",
+      "fixed_endpoint_seed4_spring_ar1_seed1_method_start08_test/inputs/nominal.csv"
+    ],
+    "fixed_endpoint": true,
+    "profile_id": "fixed_38ecb1d671a2",
+    "config_snapshot": "experiments/fixed_endpoint/config/configs.json",
+    "input_paths": [
+      "fixed_endpoint_seed4_spring_ar1_seed1_method_start08_test/inputs/ar1.csv",
+      "fixed_endpoint_seed4_spring_ar1_seed1_method_start08_test/inputs/nominal.csv"
+    ],
+    "output_pattern": "fixed_endpoint_seed4_spring_ar1_seed1_method_start08_test/results/<scenario>/start_<hour>/<OL|MPC>",
+    "initial_plan_rule": "shared_OL_initial_required; own_MPC_initial_preparation_available_only_if_explicitly_requested",
+    "local_modules": {
+      "common.py": "core/modules/fixed_endpoint/algorithms/common_ar1_historical.py",
+      "run_case.py": "core/modules/fixed_endpoint/algorithms/run_case_ar1_historical.py",
+      "run_managed_case.py": "core/modules/fixed_endpoint/execution/run_managed_case.py",
+      "solve_window.py": "core/modules/fixed_endpoint/algorithms/solve_window_ar1_historical.py",
+      "initial_reference.py": "core/modules/fixed_endpoint/algorithms/initial_reference_historical.py"
+    }
+  },
+  "fixed_endpoint_seed4_summer_ar1_historical_test": {
+    "id": "fixed_endpoint/fixed_endpoint_seed4_summer_ar1_historical_test",
+    "source_root": "fixed_endpoint_seed4_summer_ar1_historical_test",
+    "entry": "fixed_endpoint_seed4_summer_ar1_historical_test/code/run_managed_case.py",
+    "files": [
+      "fixed_endpoint_seed4_summer_ar1_historical_test/code/common.py",
+      "fixed_endpoint_seed4_summer_ar1_historical_test/code/run_case.py",
+      "fixed_endpoint_seed4_summer_ar1_historical_test/code/run_managed_case.py",
+      "fixed_endpoint_seed4_summer_ar1_historical_test/code/solve_window.py",
+      "fixed_endpoint_seed4_summer_ar1_historical_test/code/initial_reference.py",
+      "fixed_endpoint_seed4_summer_ar1_historical_test/configs/cases.json",
+      "fixed_endpoint_seed4_summer_ar1_historical_test/configs/experiment.json",
+      "fixed_endpoint_seed4_summer_ar1_historical_test/configs/input_files.json",
+      "fixed_endpoint_seed4_summer_ar1_historical_test/inputs/ar1.csv",
+      "fixed_endpoint_seed4_summer_ar1_historical_test/inputs/nominal.csv"
+    ],
+    "fixed_endpoint": true,
+    "profile_id": "fixed_d5563831df0b",
+    "config_snapshot": "experiments/fixed_endpoint/config/configs.json",
+    "input_paths": [
+      "fixed_endpoint_seed4_summer_ar1_historical_test/inputs/ar1.csv",
+      "fixed_endpoint_seed4_summer_ar1_historical_test/inputs/nominal.csv"
+    ],
+    "output_pattern": "fixed_endpoint_seed4_summer_ar1_historical_test/results/<scenario>/start_<hour>/<OL|MPC>",
+    "initial_plan_rule": "shared_OL_initial_required; own_MPC_initial_preparation_available_only_if_explicitly_requested",
+    "local_modules": {
+      "common.py": "core/modules/fixed_endpoint/algorithms/common_ar1_historical.py",
+      "run_case.py": "core/modules/fixed_endpoint/algorithms/run_case_ar1_historical.py",
+      "run_managed_case.py": "core/modules/fixed_endpoint/execution/run_managed_case.py",
+      "solve_window.py": "core/modules/fixed_endpoint/algorithms/solve_window_ar1_historical.py",
+      "initial_reference.py": "core/modules/fixed_endpoint/algorithms/initial_reference_historical.py"
+    }
+  },
+  "fixed_endpoint_seed4_summer_ar1_seed1_method_start08_test": {
+    "id": "fixed_endpoint/fixed_endpoint_seed4_summer_ar1_seed1_method_start08_test",
+    "source_root": "fixed_endpoint_seed4_summer_ar1_seed1_method_start08_test",
+    "entry": "fixed_endpoint_seed4_summer_ar1_seed1_method_start08_test/code/run_managed_case.py",
+    "files": [
+      "fixed_endpoint_seed4_summer_ar1_seed1_method_start08_test/code/common.py",
+      "fixed_endpoint_seed4_summer_ar1_seed1_method_start08_test/code/run_case.py",
+      "fixed_endpoint_seed4_summer_ar1_seed1_method_start08_test/code/run_managed_case.py",
+      "fixed_endpoint_seed4_summer_ar1_seed1_method_start08_test/code/solve_window.py",
+      "fixed_endpoint_seed4_summer_ar1_seed1_method_start08_test/code/initial_reference.py",
+      "fixed_endpoint_seed4_summer_ar1_seed1_method_start08_test/configs/cases.json",
+      "fixed_endpoint_seed4_summer_ar1_seed1_method_start08_test/configs/experiment.json",
+      "fixed_endpoint_seed4_summer_ar1_seed1_method_start08_test/configs/input_files.json",
+      "fixed_endpoint_seed4_summer_ar1_seed1_method_start08_test/inputs/ar1.csv",
+      "fixed_endpoint_seed4_summer_ar1_seed1_method_start08_test/inputs/nominal.csv"
+    ],
+    "fixed_endpoint": true,
+    "profile_id": "fixed_38ecb1d671a2",
+    "config_snapshot": "experiments/fixed_endpoint/config/configs.json",
+    "input_paths": [
+      "fixed_endpoint_seed4_summer_ar1_seed1_method_start08_test/inputs/ar1.csv",
+      "fixed_endpoint_seed4_summer_ar1_seed1_method_start08_test/inputs/nominal.csv"
+    ],
+    "output_pattern": "fixed_endpoint_seed4_summer_ar1_seed1_method_start08_test/results/<scenario>/start_<hour>/<OL|MPC>",
+    "initial_plan_rule": "shared_OL_initial_required; own_MPC_initial_preparation_available_only_if_explicitly_requested",
+    "local_modules": {
+      "common.py": "core/modules/fixed_endpoint/algorithms/common_ar1_historical.py",
+      "run_case.py": "core/modules/fixed_endpoint/algorithms/run_case_ar1_historical.py",
+      "run_managed_case.py": "core/modules/fixed_endpoint/execution/run_managed_case.py",
+      "solve_window.py": "core/modules/fixed_endpoint/algorithms/solve_window_ar1_historical.py",
+      "initial_reference.py": "core/modules/fixed_endpoint/algorithms/initial_reference_historical.py"
+    }
+  },
+  "fixed_endpoint_seed4_winter_ar1_historical_test": {
+    "id": "fixed_endpoint/fixed_endpoint_seed4_winter_ar1_historical_test",
+    "source_root": "fixed_endpoint_seed4_winter_ar1_historical_test",
+    "entry": "fixed_endpoint_seed4_winter_ar1_historical_test/code/run_managed_case.py",
+    "files": [
+      "fixed_endpoint_seed4_winter_ar1_historical_test/code/common.py",
+      "fixed_endpoint_seed4_winter_ar1_historical_test/code/run_case.py",
+      "fixed_endpoint_seed4_winter_ar1_historical_test/code/run_managed_case.py",
+      "fixed_endpoint_seed4_winter_ar1_historical_test/code/solve_window.py",
+      "fixed_endpoint_seed4_winter_ar1_historical_test/code/initial_reference.py",
+      "fixed_endpoint_seed4_winter_ar1_historical_test/configs/cases.json",
+      "fixed_endpoint_seed4_winter_ar1_historical_test/configs/experiment.json",
+      "fixed_endpoint_seed4_winter_ar1_historical_test/configs/input_files.json",
+      "fixed_endpoint_seed4_winter_ar1_historical_test/inputs/ar1.csv",
+      "fixed_endpoint_seed4_winter_ar1_historical_test/inputs/nominal.csv"
+    ],
+    "fixed_endpoint": true,
+    "profile_id": "fixed_d5563831df0b",
+    "config_snapshot": "experiments/fixed_endpoint/config/configs.json",
+    "input_paths": [
+      "fixed_endpoint_seed4_winter_ar1_historical_test/inputs/ar1.csv",
+      "fixed_endpoint_seed4_winter_ar1_historical_test/inputs/nominal.csv"
+    ],
+    "output_pattern": "fixed_endpoint_seed4_winter_ar1_historical_test/results/<scenario>/start_<hour>/<OL|MPC>",
+    "initial_plan_rule": "shared_OL_initial_required; own_MPC_initial_preparation_available_only_if_explicitly_requested",
+    "local_modules": {
+      "common.py": "core/modules/fixed_endpoint/algorithms/common_ar1_historical.py",
+      "run_case.py": "core/modules/fixed_endpoint/algorithms/run_case_ar1_historical.py",
+      "run_managed_case.py": "core/modules/fixed_endpoint/execution/run_managed_case.py",
+      "solve_window.py": "core/modules/fixed_endpoint/algorithms/solve_window_ar1_historical.py",
+      "initial_reference.py": "core/modules/fixed_endpoint/algorithms/initial_reference_historical.py"
+    }
+  },
+  "fixed_endpoint_seed4_winter_ar1_seed1_method_start08_test": {
+    "id": "fixed_endpoint/fixed_endpoint_seed4_winter_ar1_seed1_method_start08_test",
+    "source_root": "fixed_endpoint_seed4_winter_ar1_seed1_method_start08_test",
+    "entry": "fixed_endpoint_seed4_winter_ar1_seed1_method_start08_test/code/run_managed_case.py",
+    "files": [
+      "fixed_endpoint_seed4_winter_ar1_seed1_method_start08_test/code/common.py",
+      "fixed_endpoint_seed4_winter_ar1_seed1_method_start08_test/code/run_case.py",
+      "fixed_endpoint_seed4_winter_ar1_seed1_method_start08_test/code/run_managed_case.py",
+      "fixed_endpoint_seed4_winter_ar1_seed1_method_start08_test/code/solve_window.py",
+      "fixed_endpoint_seed4_winter_ar1_seed1_method_start08_test/code/initial_reference.py",
+      "fixed_endpoint_seed4_winter_ar1_seed1_method_start08_test/configs/cases.json",
+      "fixed_endpoint_seed4_winter_ar1_seed1_method_start08_test/configs/experiment.json",
+      "fixed_endpoint_seed4_winter_ar1_seed1_method_start08_test/configs/input_files.json",
+      "fixed_endpoint_seed4_winter_ar1_seed1_method_start08_test/inputs/ar1.csv",
+      "fixed_endpoint_seed4_winter_ar1_seed1_method_start08_test/inputs/nominal.csv"
+    ],
+    "fixed_endpoint": true,
+    "profile_id": "fixed_38ecb1d671a2",
+    "config_snapshot": "experiments/fixed_endpoint/config/configs.json",
+    "input_paths": [
+      "fixed_endpoint_seed4_winter_ar1_seed1_method_start08_test/inputs/ar1.csv",
+      "fixed_endpoint_seed4_winter_ar1_seed1_method_start08_test/inputs/nominal.csv"
+    ],
+    "output_pattern": "fixed_endpoint_seed4_winter_ar1_seed1_method_start08_test/results/<scenario>/start_<hour>/<OL|MPC>",
+    "initial_plan_rule": "shared_OL_initial_required; own_MPC_initial_preparation_available_only_if_explicitly_requested",
+    "local_modules": {
+      "common.py": "core/modules/fixed_endpoint/algorithms/common_ar1_historical.py",
+      "run_case.py": "core/modules/fixed_endpoint/algorithms/run_case_ar1_historical.py",
+      "run_managed_case.py": "core/modules/fixed_endpoint/execution/run_managed_case.py",
+      "solve_window.py": "core/modules/fixed_endpoint/algorithms/solve_window_ar1_historical.py",
+      "initial_reference.py": "core/modules/fixed_endpoint/algorithms/initial_reference_historical.py"
+    }
+  },
+  "fixed_endpoint_seed5_autumn_ar1_historical_test": {
+    "id": "fixed_endpoint/fixed_endpoint_seed5_autumn_ar1_historical_test",
+    "source_root": "fixed_endpoint_seed5_autumn_ar1_historical_test",
+    "entry": "fixed_endpoint_seed5_autumn_ar1_historical_test/code/run_managed_case.py",
+    "files": [
+      "fixed_endpoint_seed5_autumn_ar1_historical_test/code/common.py",
+      "fixed_endpoint_seed5_autumn_ar1_historical_test/code/run_case.py",
+      "fixed_endpoint_seed5_autumn_ar1_historical_test/code/run_managed_case.py",
+      "fixed_endpoint_seed5_autumn_ar1_historical_test/code/solve_window.py",
+      "fixed_endpoint_seed5_autumn_ar1_historical_test/code/initial_reference.py",
+      "fixed_endpoint_seed5_autumn_ar1_historical_test/configs/cases.json",
+      "fixed_endpoint_seed5_autumn_ar1_historical_test/configs/experiment.json",
+      "fixed_endpoint_seed5_autumn_ar1_historical_test/configs/input_files.json",
+      "fixed_endpoint_seed5_autumn_ar1_historical_test/inputs/ar1.csv",
+      "fixed_endpoint_seed5_autumn_ar1_historical_test/inputs/nominal.csv"
+    ],
+    "fixed_endpoint": true,
+    "profile_id": "fixed_d5563831df0b",
+    "config_snapshot": "experiments/fixed_endpoint/config/configs.json",
+    "input_paths": [
+      "fixed_endpoint_seed5_autumn_ar1_historical_test/inputs/ar1.csv",
+      "fixed_endpoint_seed5_autumn_ar1_historical_test/inputs/nominal.csv"
+    ],
+    "output_pattern": "fixed_endpoint_seed5_autumn_ar1_historical_test/results/<scenario>/start_<hour>/<OL|MPC>",
+    "initial_plan_rule": "shared_OL_initial_required; own_MPC_initial_preparation_available_only_if_explicitly_requested",
+    "local_modules": {
+      "common.py": "core/modules/fixed_endpoint/algorithms/common_ar1_historical.py",
+      "run_case.py": "core/modules/fixed_endpoint/algorithms/run_case_ar1_historical.py",
+      "run_managed_case.py": "core/modules/fixed_endpoint/execution/run_managed_case.py",
+      "solve_window.py": "core/modules/fixed_endpoint/algorithms/solve_window_ar1_historical.py",
+      "initial_reference.py": "core/modules/fixed_endpoint/algorithms/initial_reference_historical.py"
+    }
+  },
+  "fixed_endpoint_seed5_autumn_ar1_seed1_method_start08_test": {
+    "id": "fixed_endpoint/fixed_endpoint_seed5_autumn_ar1_seed1_method_start08_test",
+    "source_root": "fixed_endpoint_seed5_autumn_ar1_seed1_method_start08_test",
+    "entry": "fixed_endpoint_seed5_autumn_ar1_seed1_method_start08_test/code/run_managed_case.py",
+    "files": [
+      "fixed_endpoint_seed5_autumn_ar1_seed1_method_start08_test/code/common.py",
+      "fixed_endpoint_seed5_autumn_ar1_seed1_method_start08_test/code/run_case.py",
+      "fixed_endpoint_seed5_autumn_ar1_seed1_method_start08_test/code/run_managed_case.py",
+      "fixed_endpoint_seed5_autumn_ar1_seed1_method_start08_test/code/solve_window.py",
+      "fixed_endpoint_seed5_autumn_ar1_seed1_method_start08_test/code/initial_reference.py",
+      "fixed_endpoint_seed5_autumn_ar1_seed1_method_start08_test/configs/cases.json",
+      "fixed_endpoint_seed5_autumn_ar1_seed1_method_start08_test/configs/experiment.json",
+      "fixed_endpoint_seed5_autumn_ar1_seed1_method_start08_test/configs/input_files.json",
+      "fixed_endpoint_seed5_autumn_ar1_seed1_method_start08_test/inputs/ar1.csv",
+      "fixed_endpoint_seed5_autumn_ar1_seed1_method_start08_test/inputs/nominal.csv"
+    ],
+    "fixed_endpoint": true,
+    "profile_id": "fixed_38ecb1d671a2",
+    "config_snapshot": "experiments/fixed_endpoint/config/configs.json",
+    "input_paths": [
+      "fixed_endpoint_seed5_autumn_ar1_seed1_method_start08_test/inputs/ar1.csv",
+      "fixed_endpoint_seed5_autumn_ar1_seed1_method_start08_test/inputs/nominal.csv"
+    ],
+    "output_pattern": "fixed_endpoint_seed5_autumn_ar1_seed1_method_start08_test/results/<scenario>/start_<hour>/<OL|MPC>",
+    "initial_plan_rule": "shared_OL_initial_required; own_MPC_initial_preparation_available_only_if_explicitly_requested",
+    "local_modules": {
+      "common.py": "core/modules/fixed_endpoint/algorithms/common_ar1_historical.py",
+      "run_case.py": "core/modules/fixed_endpoint/algorithms/run_case_ar1_historical.py",
+      "run_managed_case.py": "core/modules/fixed_endpoint/execution/run_managed_case.py",
+      "solve_window.py": "core/modules/fixed_endpoint/algorithms/solve_window_ar1_historical.py",
+      "initial_reference.py": "core/modules/fixed_endpoint/algorithms/initial_reference_historical.py"
+    }
+  },
+  "fixed_endpoint_seed5_spring_ar1_historical_test": {
+    "id": "fixed_endpoint/fixed_endpoint_seed5_spring_ar1_historical_test",
+    "source_root": "fixed_endpoint_seed5_spring_ar1_historical_test",
+    "entry": "fixed_endpoint_seed5_spring_ar1_historical_test/code/run_managed_case.py",
+    "files": [
+      "fixed_endpoint_seed5_spring_ar1_historical_test/code/common.py",
+      "fixed_endpoint_seed5_spring_ar1_historical_test/code/run_case.py",
+      "fixed_endpoint_seed5_spring_ar1_historical_test/code/run_managed_case.py",
+      "fixed_endpoint_seed5_spring_ar1_historical_test/code/solve_window.py",
+      "fixed_endpoint_seed5_spring_ar1_historical_test/code/initial_reference.py",
+      "fixed_endpoint_seed5_spring_ar1_historical_test/configs/cases.json",
+      "fixed_endpoint_seed5_spring_ar1_historical_test/configs/experiment.json",
+      "fixed_endpoint_seed5_spring_ar1_historical_test/configs/input_files.json",
+      "fixed_endpoint_seed5_spring_ar1_historical_test/inputs/ar1.csv",
+      "fixed_endpoint_seed5_spring_ar1_historical_test/inputs/nominal.csv"
+    ],
+    "fixed_endpoint": true,
+    "profile_id": "fixed_8ba9d75a6459",
+    "config_snapshot": "experiments/fixed_endpoint/config/configs.json",
+    "input_paths": [
+      "fixed_endpoint_seed5_spring_ar1_historical_test/inputs/ar1.csv",
+      "fixed_endpoint_seed5_spring_ar1_historical_test/inputs/nominal.csv"
+    ],
+    "output_pattern": "fixed_endpoint_seed5_spring_ar1_historical_test/results/<scenario>/start_<hour>/<OL|MPC>",
+    "initial_plan_rule": "shared_OL_initial_required; own_MPC_initial_preparation_available_only_if_explicitly_requested",
+    "local_modules": {
+      "common.py": "core/modules/fixed_endpoint/algorithms/common_ar1_historical.py",
+      "run_case.py": "core/modules/fixed_endpoint/algorithms/run_case_ar1_historical.py",
+      "run_managed_case.py": "core/modules/fixed_endpoint/execution/run_managed_case.py",
+      "solve_window.py": "core/modules/fixed_endpoint/algorithms/solve_window_ar1_historical.py",
+      "initial_reference.py": "core/modules/fixed_endpoint/algorithms/initial_reference_historical.py"
+    }
+  },
+  "fixed_endpoint_seed5_spring_ar1_seed1_method_start08_test": {
+    "id": "fixed_endpoint/fixed_endpoint_seed5_spring_ar1_seed1_method_start08_test",
+    "source_root": "fixed_endpoint_seed5_spring_ar1_seed1_method_start08_test",
+    "entry": "fixed_endpoint_seed5_spring_ar1_seed1_method_start08_test/code/run_managed_case.py",
+    "files": [
+      "fixed_endpoint_seed5_spring_ar1_seed1_method_start08_test/code/common.py",
+      "fixed_endpoint_seed5_spring_ar1_seed1_method_start08_test/code/run_case.py",
+      "fixed_endpoint_seed5_spring_ar1_seed1_method_start08_test/code/run_managed_case.py",
+      "fixed_endpoint_seed5_spring_ar1_seed1_method_start08_test/code/solve_window.py",
+      "fixed_endpoint_seed5_spring_ar1_seed1_method_start08_test/code/initial_reference.py",
+      "fixed_endpoint_seed5_spring_ar1_seed1_method_start08_test/configs/cases.json",
+      "fixed_endpoint_seed5_spring_ar1_seed1_method_start08_test/configs/experiment.json",
+      "fixed_endpoint_seed5_spring_ar1_seed1_method_start08_test/configs/input_files.json",
+      "fixed_endpoint_seed5_spring_ar1_seed1_method_start08_test/inputs/ar1.csv",
+      "fixed_endpoint_seed5_spring_ar1_seed1_method_start08_test/inputs/nominal.csv"
+    ],
+    "fixed_endpoint": true,
+    "profile_id": "fixed_38ecb1d671a2",
+    "config_snapshot": "experiments/fixed_endpoint/config/configs.json",
+    "input_paths": [
+      "fixed_endpoint_seed5_spring_ar1_seed1_method_start08_test/inputs/ar1.csv",
+      "fixed_endpoint_seed5_spring_ar1_seed1_method_start08_test/inputs/nominal.csv"
+    ],
+    "output_pattern": "fixed_endpoint_seed5_spring_ar1_seed1_method_start08_test/results/<scenario>/start_<hour>/<OL|MPC>",
+    "initial_plan_rule": "shared_OL_initial_required; own_MPC_initial_preparation_available_only_if_explicitly_requested",
+    "local_modules": {
+      "common.py": "core/modules/fixed_endpoint/algorithms/common_ar1_historical.py",
+      "run_case.py": "core/modules/fixed_endpoint/algorithms/run_case_ar1_historical.py",
+      "run_managed_case.py": "core/modules/fixed_endpoint/execution/run_managed_case.py",
+      "solve_window.py": "core/modules/fixed_endpoint/algorithms/solve_window_ar1_historical.py",
+      "initial_reference.py": "core/modules/fixed_endpoint/algorithms/initial_reference_historical.py"
+    }
+  },
+  "fixed_endpoint_seed5_summer_ar1_historical_test": {
+    "id": "fixed_endpoint/fixed_endpoint_seed5_summer_ar1_historical_test",
+    "source_root": "fixed_endpoint_seed5_summer_ar1_historical_test",
+    "entry": "fixed_endpoint_seed5_summer_ar1_historical_test/code/run_managed_case.py",
+    "files": [
+      "fixed_endpoint_seed5_summer_ar1_historical_test/code/common.py",
+      "fixed_endpoint_seed5_summer_ar1_historical_test/code/run_case.py",
+      "fixed_endpoint_seed5_summer_ar1_historical_test/code/run_managed_case.py",
+      "fixed_endpoint_seed5_summer_ar1_historical_test/code/solve_window.py",
+      "fixed_endpoint_seed5_summer_ar1_historical_test/code/initial_reference.py",
+      "fixed_endpoint_seed5_summer_ar1_historical_test/configs/cases.json",
+      "fixed_endpoint_seed5_summer_ar1_historical_test/configs/experiment.json",
+      "fixed_endpoint_seed5_summer_ar1_historical_test/configs/input_files.json",
+      "fixed_endpoint_seed5_summer_ar1_historical_test/inputs/ar1.csv",
+      "fixed_endpoint_seed5_summer_ar1_historical_test/inputs/nominal.csv"
+    ],
+    "fixed_endpoint": true,
+    "profile_id": "fixed_d5563831df0b",
+    "config_snapshot": "experiments/fixed_endpoint/config/configs.json",
+    "input_paths": [
+      "fixed_endpoint_seed5_summer_ar1_historical_test/inputs/ar1.csv",
+      "fixed_endpoint_seed5_summer_ar1_historical_test/inputs/nominal.csv"
+    ],
+    "output_pattern": "fixed_endpoint_seed5_summer_ar1_historical_test/results/<scenario>/start_<hour>/<OL|MPC>",
+    "initial_plan_rule": "shared_OL_initial_required; own_MPC_initial_preparation_available_only_if_explicitly_requested",
+    "local_modules": {
+      "common.py": "core/modules/fixed_endpoint/algorithms/common_ar1_historical.py",
+      "run_case.py": "core/modules/fixed_endpoint/algorithms/run_case_ar1_historical.py",
+      "run_managed_case.py": "core/modules/fixed_endpoint/execution/run_managed_case.py",
+      "solve_window.py": "core/modules/fixed_endpoint/algorithms/solve_window_ar1_historical.py",
+      "initial_reference.py": "core/modules/fixed_endpoint/algorithms/initial_reference_historical.py"
+    }
+  },
+  "fixed_endpoint_seed5_summer_ar1_seed1_method_start08_test": {
+    "id": "fixed_endpoint/fixed_endpoint_seed5_summer_ar1_seed1_method_start08_test",
+    "source_root": "fixed_endpoint_seed5_summer_ar1_seed1_method_start08_test",
+    "entry": "fixed_endpoint_seed5_summer_ar1_seed1_method_start08_test/code/run_managed_case.py",
+    "files": [
+      "fixed_endpoint_seed5_summer_ar1_seed1_method_start08_test/code/common.py",
+      "fixed_endpoint_seed5_summer_ar1_seed1_method_start08_test/code/run_case.py",
+      "fixed_endpoint_seed5_summer_ar1_seed1_method_start08_test/code/run_managed_case.py",
+      "fixed_endpoint_seed5_summer_ar1_seed1_method_start08_test/code/solve_window.py",
+      "fixed_endpoint_seed5_summer_ar1_seed1_method_start08_test/code/initial_reference.py",
+      "fixed_endpoint_seed5_summer_ar1_seed1_method_start08_test/configs/cases.json",
+      "fixed_endpoint_seed5_summer_ar1_seed1_method_start08_test/configs/experiment.json",
+      "fixed_endpoint_seed5_summer_ar1_seed1_method_start08_test/configs/input_files.json",
+      "fixed_endpoint_seed5_summer_ar1_seed1_method_start08_test/inputs/ar1.csv",
+      "fixed_endpoint_seed5_summer_ar1_seed1_method_start08_test/inputs/nominal.csv"
+    ],
+    "fixed_endpoint": true,
+    "profile_id": "fixed_38ecb1d671a2",
+    "config_snapshot": "experiments/fixed_endpoint/config/configs.json",
+    "input_paths": [
+      "fixed_endpoint_seed5_summer_ar1_seed1_method_start08_test/inputs/ar1.csv",
+      "fixed_endpoint_seed5_summer_ar1_seed1_method_start08_test/inputs/nominal.csv"
+    ],
+    "output_pattern": "fixed_endpoint_seed5_summer_ar1_seed1_method_start08_test/results/<scenario>/start_<hour>/<OL|MPC>",
+    "initial_plan_rule": "shared_OL_initial_required; own_MPC_initial_preparation_available_only_if_explicitly_requested",
+    "local_modules": {
+      "common.py": "core/modules/fixed_endpoint/algorithms/common_ar1_historical.py",
+      "run_case.py": "core/modules/fixed_endpoint/algorithms/run_case_ar1_historical.py",
+      "run_managed_case.py": "core/modules/fixed_endpoint/execution/run_managed_case.py",
+      "solve_window.py": "core/modules/fixed_endpoint/algorithms/solve_window_ar1_historical.py",
+      "initial_reference.py": "core/modules/fixed_endpoint/algorithms/initial_reference_historical.py"
+    }
+  },
+  "fixed_endpoint_seed5_winter_ar1_historical_test": {
+    "id": "fixed_endpoint/fixed_endpoint_seed5_winter_ar1_historical_test",
+    "source_root": "fixed_endpoint_seed5_winter_ar1_historical_test",
+    "entry": "fixed_endpoint_seed5_winter_ar1_historical_test/code/run_managed_case.py",
+    "files": [
+      "fixed_endpoint_seed5_winter_ar1_historical_test/code/common.py",
+      "fixed_endpoint_seed5_winter_ar1_historical_test/code/run_case.py",
+      "fixed_endpoint_seed5_winter_ar1_historical_test/code/run_managed_case.py",
+      "fixed_endpoint_seed5_winter_ar1_historical_test/code/solve_window.py",
+      "fixed_endpoint_seed5_winter_ar1_historical_test/code/initial_reference.py",
+      "fixed_endpoint_seed5_winter_ar1_historical_test/configs/cases.json",
+      "fixed_endpoint_seed5_winter_ar1_historical_test/configs/experiment.json",
+      "fixed_endpoint_seed5_winter_ar1_historical_test/configs/input_files.json",
+      "fixed_endpoint_seed5_winter_ar1_historical_test/inputs/ar1.csv",
+      "fixed_endpoint_seed5_winter_ar1_historical_test/inputs/nominal.csv"
+    ],
+    "fixed_endpoint": true,
+    "profile_id": "fixed_d5563831df0b",
+    "config_snapshot": "experiments/fixed_endpoint/config/configs.json",
+    "input_paths": [
+      "fixed_endpoint_seed5_winter_ar1_historical_test/inputs/ar1.csv",
+      "fixed_endpoint_seed5_winter_ar1_historical_test/inputs/nominal.csv"
+    ],
+    "output_pattern": "fixed_endpoint_seed5_winter_ar1_historical_test/results/<scenario>/start_<hour>/<OL|MPC>",
+    "initial_plan_rule": "shared_OL_initial_required; own_MPC_initial_preparation_available_only_if_explicitly_requested",
+    "local_modules": {
+      "common.py": "core/modules/fixed_endpoint/algorithms/common_ar1_historical.py",
+      "run_case.py": "core/modules/fixed_endpoint/algorithms/run_case_ar1_historical.py",
+      "run_managed_case.py": "core/modules/fixed_endpoint/execution/run_managed_case.py",
+      "solve_window.py": "core/modules/fixed_endpoint/algorithms/solve_window_ar1_historical.py",
+      "initial_reference.py": "core/modules/fixed_endpoint/algorithms/initial_reference_historical.py"
+    }
+  },
+  "fixed_endpoint_seed5_winter_ar1_seed1_method_start08_test": {
+    "id": "fixed_endpoint/fixed_endpoint_seed5_winter_ar1_seed1_method_start08_test",
+    "source_root": "fixed_endpoint_seed5_winter_ar1_seed1_method_start08_test",
+    "entry": "fixed_endpoint_seed5_winter_ar1_seed1_method_start08_test/code/run_managed_case.py",
+    "files": [
+      "fixed_endpoint_seed5_winter_ar1_seed1_method_start08_test/code/common.py",
+      "fixed_endpoint_seed5_winter_ar1_seed1_method_start08_test/code/run_case.py",
+      "fixed_endpoint_seed5_winter_ar1_seed1_method_start08_test/code/run_managed_case.py",
+      "fixed_endpoint_seed5_winter_ar1_seed1_method_start08_test/code/solve_window.py",
+      "fixed_endpoint_seed5_winter_ar1_seed1_method_start08_test/code/initial_reference.py",
+      "fixed_endpoint_seed5_winter_ar1_seed1_method_start08_test/configs/cases.json",
+      "fixed_endpoint_seed5_winter_ar1_seed1_method_start08_test/configs/experiment.json",
+      "fixed_endpoint_seed5_winter_ar1_seed1_method_start08_test/configs/input_files.json",
+      "fixed_endpoint_seed5_winter_ar1_seed1_method_start08_test/inputs/ar1.csv",
+      "fixed_endpoint_seed5_winter_ar1_seed1_method_start08_test/inputs/nominal.csv"
+    ],
+    "fixed_endpoint": true,
+    "profile_id": "fixed_38ecb1d671a2",
+    "config_snapshot": "experiments/fixed_endpoint/config/configs.json",
+    "input_paths": [
+      "fixed_endpoint_seed5_winter_ar1_seed1_method_start08_test/inputs/ar1.csv",
+      "fixed_endpoint_seed5_winter_ar1_seed1_method_start08_test/inputs/nominal.csv"
+    ],
+    "output_pattern": "fixed_endpoint_seed5_winter_ar1_seed1_method_start08_test/results/<scenario>/start_<hour>/<OL|MPC>",
+    "initial_plan_rule": "shared_OL_initial_required; own_MPC_initial_preparation_available_only_if_explicitly_requested",
+    "local_modules": {
+      "common.py": "core/modules/fixed_endpoint/algorithms/common_ar1_historical.py",
+      "run_case.py": "core/modules/fixed_endpoint/algorithms/run_case_ar1_historical.py",
+      "run_managed_case.py": "core/modules/fixed_endpoint/execution/run_managed_case.py",
+      "solve_window.py": "core/modules/fixed_endpoint/algorithms/solve_window_ar1_historical.py",
+      "initial_reference.py": "core/modules/fixed_endpoint/algorithms/initial_reference_historical.py"
+    }
+  },
+  "fixed_endpoint_summer_ar1_historical_test": {
+    "id": "fixed_endpoint/fixed_endpoint_summer_ar1_historical_test",
+    "source_root": "fixed_endpoint_summer_ar1_historical_test",
+    "entry": "fixed_endpoint_summer_ar1_historical_test/code/run_managed_case.py",
+    "files": [
+      "fixed_endpoint_summer_ar1_historical_test/code/common.py",
+      "fixed_endpoint_summer_ar1_historical_test/code/run_case.py",
+      "fixed_endpoint_summer_ar1_historical_test/code/run_managed_case.py",
+      "fixed_endpoint_summer_ar1_historical_test/code/solve_window.py",
+      "fixed_endpoint_summer_ar1_historical_test/code/initial_reference.py",
+      "fixed_endpoint_summer_ar1_historical_test/configs/cases.json",
+      "fixed_endpoint_summer_ar1_historical_test/configs/experiment.json",
+      "fixed_endpoint_summer_ar1_historical_test/configs/input_files.json",
+      "fixed_endpoint_summer_ar1_historical_test/inputs/ar1.csv",
+      "fixed_endpoint_summer_ar1_historical_test/inputs/nominal.csv"
+    ],
+    "fixed_endpoint": true,
+    "profile_id": "fixed_2d300a23a785",
+    "config_snapshot": "experiments/fixed_endpoint/config/configs.json",
+    "input_paths": [
+      "fixed_endpoint_summer_ar1_historical_test/inputs/ar1.csv",
+      "fixed_endpoint_summer_ar1_historical_test/inputs/nominal.csv"
+    ],
+    "output_pattern": "fixed_endpoint_summer_ar1_historical_test/results/<scenario>/start_<hour>/<OL|MPC>",
+    "initial_plan_rule": "shared_OL_initial_required; own_MPC_initial_preparation_available_only_if_explicitly_requested",
+    "local_modules": {
+      "common.py": "core/modules/fixed_endpoint/algorithms/common_ar1_historical.py",
+      "run_case.py": "core/modules/fixed_endpoint/algorithms/run_case_ar1_historical.py",
+      "run_managed_case.py": "core/modules/fixed_endpoint/execution/run_managed_case.py",
+      "solve_window.py": "core/modules/fixed_endpoint/algorithms/solve_window_ar1_historical.py",
+      "initial_reference.py": "core/modules/fixed_endpoint/algorithms/initial_reference_historical.py"
+    }
+  },
+  "fixed_endpoint_summer_ar1_remaining_window_test": {
+    "id": "fixed_endpoint/fixed_endpoint_summer_ar1_remaining_window_test",
+    "source_root": "fixed_endpoint_summer_ar1_remaining_window_test",
+    "entry": "fixed_endpoint_summer_ar1_remaining_window_test/code/run_managed_case.py",
+    "files": [
+      "fixed_endpoint_summer_ar1_remaining_window_test/code/common.py",
+      "fixed_endpoint_summer_ar1_remaining_window_test/code/dual_certificate.py",
+      "fixed_endpoint_summer_ar1_remaining_window_test/code/run_case.py",
+      "fixed_endpoint_summer_ar1_remaining_window_test/code/run_managed_case.py",
+      "fixed_endpoint_summer_ar1_remaining_window_test/code/solve_window.py",
+      "fixed_endpoint_summer_ar1_remaining_window_test/code/initial_reference.py",
+      "fixed_endpoint_summer_ar1_remaining_window_test/configs/cases.json",
+      "fixed_endpoint_summer_ar1_remaining_window_test/configs/experiment.json",
+      "fixed_endpoint_summer_ar1_remaining_window_test/configs/input_files.json",
+      "fixed_endpoint_summer_ar1_remaining_window_test/inputs/ar1.csv",
+      "fixed_endpoint_summer_ar1_remaining_window_test/inputs/nominal.csv"
+    ],
+    "fixed_endpoint": true,
+    "profile_id": "fixed_5253e818a2ee",
+    "config_snapshot": "experiments/fixed_endpoint/config/configs.json",
+    "input_paths": [
+      "fixed_endpoint_summer_ar1_remaining_window_test/inputs/ar1.csv",
+      "fixed_endpoint_summer_ar1_remaining_window_test/inputs/nominal.csv"
+    ],
+    "output_pattern": "fixed_endpoint_summer_ar1_remaining_window_test/results/<scenario>/start_<hour>/<OL|MPC>",
+    "initial_plan_rule": "shared_OL_initial_required; own_MPC_initial_preparation_available_only_if_explicitly_requested",
+    "local_modules": {
+      "common.py": "core/modules/fixed_endpoint/algorithms/common_ar1_remaining.py",
+      "dual_certificate.py": "core/modules/fixed_endpoint/validation/dual_certificate.py",
+      "run_case.py": "core/modules/fixed_endpoint/algorithms/run_case_ar1_remaining.py",
+      "run_managed_case.py": "core/modules/fixed_endpoint/execution/run_managed_case.py",
+      "solve_window.py": "core/modules/fixed_endpoint/algorithms/solve_window_ar1_remaining.py",
+      "initial_reference.py": "core/modules/fixed_endpoint/algorithms/initial_reference_remaining.py"
+    }
+  },
+  "fixed_endpoint_test": {
+    "id": "fixed_endpoint/fixed_endpoint_test",
+    "source_root": "fixed_endpoint_test",
+    "entry": "fixed_endpoint_test/code/run_managed_case.py",
+    "files": [
+      "fixed_endpoint_test/code/common.py",
+      "fixed_endpoint_test/code/coordinator.py",
+      "fixed_endpoint_test/code/prepare_mpc_initial.py",
+      "fixed_endpoint_test/code/quality_reviews.py",
+      "fixed_endpoint_test/code/run_case.py",
+      "fixed_endpoint_test/code/run_managed_case.py",
+      "fixed_endpoint_test/code/solve_window.py",
+      "fixed_endpoint_test/code/stable_start.py",
+      "fixed_endpoint_test/code/tolerant_reference.py",
+      "fixed_endpoint_test/code/initial_reference.py",
+      "fixed_endpoint_test/configs/active_cases.json",
+      "fixed_endpoint_test/configs/active_execution.json",
+      "fixed_endpoint_test/configs/cases.json",
+      "fixed_endpoint_test/configs/experiment.json",
+      "fixed_endpoint_test/configs/input_files.json",
+      "fixed_endpoint_test/inputs/ar1.csv",
+      "fixed_endpoint_test/inputs/iid.csv",
+      "fixed_endpoint_test/inputs/nominal.csv",
+      "fixed_endpoint_test/inputs/perfect.csv"
+    ],
+    "fixed_endpoint": true,
+    "profile_id": "fixed_bf28232eef2b",
+    "config_snapshot": "experiments/fixed_endpoint/config/configs.json",
+    "input_paths": [
+      "fixed_endpoint_test/inputs/ar1.csv",
+      "fixed_endpoint_test/inputs/iid.csv",
+      "fixed_endpoint_test/inputs/nominal.csv",
+      "fixed_endpoint_test/inputs/perfect.csv"
+    ],
+    "output_pattern": "fixed_endpoint_test/results/<scenario>/start_<hour>/<OL|MPC>",
+    "initial_plan_rule": "shared_OL_initial_required; own_MPC_initial_preparation_available_only_if_explicitly_requested",
+    "local_modules": {
+      "common.py": "core/modules/fixed_endpoint/algorithms/common_base.py",
+      "coordinator.py": "core/modules/fixed_endpoint/execution/coordinator_base.py",
+      "prepare_mpc_initial.py": "core/modules/fixed_endpoint/execution/prepare_mpc_initial.py",
+      "quality_reviews.py": "core/modules/fixed_endpoint/validation/quality_reviews.py",
+      "run_case.py": "core/modules/fixed_endpoint/algorithms/run_case_base.py",
+      "run_managed_case.py": "core/modules/fixed_endpoint/execution/run_managed_case.py",
+      "solve_window.py": "core/modules/fixed_endpoint/algorithms/solve_window_base.py",
+      "stable_start.py": "core/modules/fixed_endpoint/execution/stable_start.py",
+      "tolerant_reference.py": "core/modules/fixed_endpoint/execution/tolerant_reference.py",
+      "initial_reference.py": "core/modules/fixed_endpoint/algorithms/initial_reference_base.py"
+    }
+  },
+  "fixed_endpoint_winter_ar1_historical_test": {
+    "id": "fixed_endpoint/fixed_endpoint_winter_ar1_historical_test",
+    "source_root": "fixed_endpoint_winter_ar1_historical_test",
+    "entry": "fixed_endpoint_winter_ar1_historical_test/code/run_managed_case.py",
+    "files": [
+      "fixed_endpoint_winter_ar1_historical_test/code/common.py",
+      "fixed_endpoint_winter_ar1_historical_test/code/run_case.py",
+      "fixed_endpoint_winter_ar1_historical_test/code/run_managed_case.py",
+      "fixed_endpoint_winter_ar1_historical_test/code/solve_window.py",
+      "fixed_endpoint_winter_ar1_historical_test/code/initial_reference.py",
+      "fixed_endpoint_winter_ar1_historical_test/configs/cases.json",
+      "fixed_endpoint_winter_ar1_historical_test/configs/experiment.json",
+      "fixed_endpoint_winter_ar1_historical_test/configs/input_files.json",
+      "fixed_endpoint_winter_ar1_historical_test/inputs/ar1.csv",
+      "fixed_endpoint_winter_ar1_historical_test/inputs/nominal.csv",
+      "fixed_endpoint_winter_ar1_historical_test/inputs/nominal_reference_march.csv"
+    ],
+    "fixed_endpoint": true,
+    "profile_id": "fixed_2d300a23a785",
+    "config_snapshot": "experiments/fixed_endpoint/config/configs.json",
+    "input_paths": [
+      "fixed_endpoint_winter_ar1_historical_test/inputs/ar1.csv",
+      "fixed_endpoint_winter_ar1_historical_test/inputs/nominal.csv",
+      "fixed_endpoint_winter_ar1_historical_test/inputs/nominal_reference_march.csv"
+    ],
+    "output_pattern": "fixed_endpoint_winter_ar1_historical_test/results/<scenario>/start_<hour>/<OL|MPC>",
+    "initial_plan_rule": "shared_OL_initial_required; own_MPC_initial_preparation_available_only_if_explicitly_requested",
+    "local_modules": {
+      "common.py": "core/modules/fixed_endpoint/algorithms/common_ar1_historical.py",
+      "run_case.py": "core/modules/fixed_endpoint/algorithms/run_case_ar1_historical.py",
+      "run_managed_case.py": "core/modules/fixed_endpoint/execution/run_managed_case.py",
+      "solve_window.py": "core/modules/fixed_endpoint/algorithms/solve_window_ar1_historical.py",
+      "initial_reference.py": "core/modules/fixed_endpoint/algorithms/initial_reference_historical.py"
+    }
+  },
+  "fixed_endpoint_winter_ar1_remaining_window_test": {
+    "id": "fixed_endpoint/fixed_endpoint_winter_ar1_remaining_window_test",
+    "source_root": "fixed_endpoint_winter_ar1_remaining_window_test",
+    "entry": "fixed_endpoint_winter_ar1_remaining_window_test/code/run_managed_case.py",
+    "files": [
+      "fixed_endpoint_winter_ar1_remaining_window_test/code/common.py",
+      "fixed_endpoint_winter_ar1_remaining_window_test/code/dual_certificate.py",
+      "fixed_endpoint_winter_ar1_remaining_window_test/code/run_case.py",
+      "fixed_endpoint_winter_ar1_remaining_window_test/code/run_managed_case.py",
+      "fixed_endpoint_winter_ar1_remaining_window_test/code/solve_window.py",
+      "fixed_endpoint_winter_ar1_remaining_window_test/code/initial_reference.py",
+      "fixed_endpoint_winter_ar1_remaining_window_test/configs/cases.json",
+      "fixed_endpoint_winter_ar1_remaining_window_test/configs/experiment.json",
+      "fixed_endpoint_winter_ar1_remaining_window_test/configs/input_files.json",
+      "fixed_endpoint_winter_ar1_remaining_window_test/inputs/ar1.csv",
+      "fixed_endpoint_winter_ar1_remaining_window_test/inputs/nominal.csv"
+    ],
+    "fixed_endpoint": true,
+    "profile_id": "fixed_5253e818a2ee",
+    "config_snapshot": "experiments/fixed_endpoint/config/configs.json",
+    "input_paths": [
+      "fixed_endpoint_winter_ar1_remaining_window_test/inputs/ar1.csv",
+      "fixed_endpoint_winter_ar1_remaining_window_test/inputs/nominal.csv"
+    ],
+    "output_pattern": "fixed_endpoint_winter_ar1_remaining_window_test/results/<scenario>/start_<hour>/<OL|MPC>",
+    "initial_plan_rule": "shared_OL_initial_required; own_MPC_initial_preparation_available_only_if_explicitly_requested",
+    "local_modules": {
+      "common.py": "core/modules/fixed_endpoint/algorithms/common_ar1_remaining.py",
+      "dual_certificate.py": "core/modules/fixed_endpoint/validation/dual_certificate.py",
+      "run_case.py": "core/modules/fixed_endpoint/algorithms/run_case_ar1_remaining.py",
+      "run_managed_case.py": "core/modules/fixed_endpoint/execution/run_managed_case.py",
+      "solve_window.py": "core/modules/fixed_endpoint/algorithms/solve_window_ar1_remaining.py",
+      "initial_reference.py": "core/modules/fixed_endpoint/algorithms/initial_reference_remaining.py"
+    }
+  }
+}

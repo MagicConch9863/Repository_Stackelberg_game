@@ -1,0 +1,74 @@
+[
+  {
+    "season": "winter",
+    "rho": 0.1,
+    "name": "winter_rho_0p1_OL4h",
+    "output": "__SOURCE_ROOT__\\study_queue\\rho_ol4h\\results\\rho_0p1\\winter"
+  },
+  {
+    "season": "spring",
+    "rho": 0.1,
+    "name": "spring_rho_0p1_OL4h",
+    "output": "__SOURCE_ROOT__\\study_queue\\rho_ol4h\\results\\rho_0p1\\spring"
+  },
+  {
+    "season": "summer",
+    "rho": 0.1,
+    "name": "summer_rho_0p1_OL4h",
+    "output": "__SOURCE_ROOT__\\study_queue\\rho_ol4h\\results\\rho_0p1\\summer"
+  },
+  {
+    "season": "autumn",
+    "rho": 0.1,
+    "name": "autumn_rho_0p1_OL4h",
+    "output": "__SOURCE_ROOT__\\study_queue\\rho_ol4h\\results\\rho_0p1\\autumn"
+  },
+  {
+    "season": "winter",
+    "rho": 0.5,
+    "name": "winter_rho_0p5_OL4h",
+    "output": "__SOURCE_ROOT__\\study_queue\\rho_ol4h\\results\\rho_0p5\\winter"
+  },
+  {
+    "season": "spring",
+    "rho": 0.5,
+    "name": "spring_rho_0p5_OL4h",
+    "output": "__SOURCE_ROOT__\\study_queue\\rho_ol4h\\results\\rho_0p5\\spring"
+  },
+  {
+    "season": "summer",
+    "rho": 0.5,
+    "name": "summer_rho_0p5_OL4h",
+    "output": "__SOURCE_ROOT__\\study_queue\\rho_ol4h\\results\\rho_0p5\\summer"
+  },
+  {
+    "season": "autumn",
+    "rho": 0.5,
+    "name": "autumn_rho_0p5_OL4h",
+    "output": "__SOURCE_ROOT__\\study_queue\\rho_ol4h\\results\\rho_0p5\\autumn"
+  },
+  {
+    "season": "winter",
+    "rho": 0.9,
+    "name": "winter_rho_0p9_OL4h",
+    "output": "__SOURCE_ROOT__\\study_queue\\rho_ol4h\\results\\rho_0p9\\winter"
+  },
+  {
+    "season": "spring",
+    "rho": 0.9,
+    "name": "spring_rho_0p9_OL4h",
+    "output": "__SOURCE_ROOT__\\study_queue\\rho_ol4h\\results\\rho_0p9\\spring"
+  },
+  {
+    "season": "summer",
+    "rho": 0.9,
+    "name": "summer_rho_0p9_OL4h",
+    "output": "__SOURCE_ROOT__\\study_queue\\rho_ol4h\\results\\rho_0p9\\summer"
+  },
+  {
+    "season": "autumn",
+    "rho": 0.9,
+    "name": "autumn_rho_0p9_OL4h",
+    "output": "__SOURCE_ROOT__\\study_queue\\rho_ol4h\\results\\rho_0p9\\autumn"
+  }
+]

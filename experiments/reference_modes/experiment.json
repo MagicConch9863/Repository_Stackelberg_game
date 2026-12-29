@@ -1,0 +1,20 @@
+{
+  "id": "reference_modes",
+  "source_root": "stackelberg_scenario_analysis/phase4",
+  "entry": "stackelberg_scenario_analysis/phase4/p4_run.py",
+  "files": [
+    "stackelberg_scenario_analysis/phase4/input_data/pa_de_lu_seq1_2025.csv",
+    "stackelberg_scenario_analysis/phase4/input_data/pa_de_lu_seq1_2026.csv",
+    "stackelberg_scenario_analysis/phase4/input_data/pv_smard_de_lu_2026_07.csv",
+    "stackelberg_scenario_analysis/phase4/p4_common.py",
+    "stackelberg_scenario_analysis/phase4/p4_run.py",
+    "stackelberg_scenario_analysis/phase4/p4_s1_baseline.py",
+    "stackelberg_scenario_analysis/phase4/p4_s2_fixed_tariff.py",
+    "stackelberg_scenario_analysis/phase4/p4_s3_stackelberg.py",
+    "stackelberg_scenario_analysis/phase4/p4_s4_centralized.py",
+    "stackelberg_scenario_analysis/phase4/soc_soft_band.py"
+  ],
+  "fixed_endpoint": false,
+  "local_modules": {},
+  "input_paths": []
+}
